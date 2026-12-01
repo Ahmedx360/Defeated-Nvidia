@@ -110,6 +110,9 @@ const SETTINGS: &[(&str, &str)] = &[
     ("VICTORY_WC_NO_BACK_MIN_KB", "1024"),
     // The title's page-mapping copies kept without Windows views
     ("VICTORY_SOFT_VIEWS", "copies"),
+    // The measured outdoor path asks thousands of already-current ranges again each frame.
+    // Keep their coverage per copy so refreshes can skip those rereads.
+    ("VICTORY_RANGE_MEMO", "1"),
     // Textures
     ("VICTORY_TEXTURE_POOL", "1"),
     ("VICTORY_RIPE_BLOCKS", "0"),
