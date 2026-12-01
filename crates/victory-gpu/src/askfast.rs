@@ -1,5 +1,5 @@
 //! The submitting thread's write-watch asking without the reset
-//! (`VICTORY_ASK_FAST=1`; `=check` compares both ways; off by default).
+//! (`VICTORY_ASK_FAST=1`; `=check` compares both ways; on by default).
 //!
 //! # What the asking costs, and why
 //!
@@ -85,6 +85,8 @@ pub(crate) fn mode() -> Mode {
         let mode = match std::env::var("VICTORY_ASK_FAST").as_deref().map(str::trim) {
             Ok("1") | Ok("on") => Mode::On,
             Ok("check") | Ok("2") => Mode::Check,
+            Ok("0") | Ok("off") => Mode::Off,
+            Err(std::env::VarError::NotPresent) => Mode::On,
             _ => Mode::Off,
         };
         if mode != Mode::Off {
