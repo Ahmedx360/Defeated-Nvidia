@@ -5,6 +5,12 @@ on:
     branches: [ main, master, codex/series-s-mip-residency ]
   pull_request:
   workflow_dispatch:   # "Run workflow" button in the Actions tab
+    inputs:
+      profile:
+        description: "Build type (diag: the timeline and symbols for performance traces)"
+        type: choice
+        default: release
+        options: [release, diag]
 
 jobs:
   build-windows:
@@ -25,13 +31,32 @@ jobs:
         uses: Swatinem/rust-cache@v2
 
       - name: Build victory.exe (release)
+        if: ${{ inputs.profile != 'diag' }}
         run: cargo build --release -p victory --target x86_64-pc-windows-msvc
 
       - name: Upload exe
+        if: ${{ inputs.profile != 'diag' }}
         uses: actions/upload-artifact@v4
         with:
           name: victory-windows-x64
           path: |
             target/x86_64-pc-windows-msvc/release/victory.exe
             target/x86_64-pc-windows-msvc/release/*.dll
+          if-no-files-found: error
+
+      # The diagnostics build writes the timeline (VICTORY_TIMELINE=<file>); its PDB
+      # lets the report name the functions instead of addresses.
+      - name: Build victory.exe (diag)
+        if: ${{ inputs.profile == 'diag' }}
+        run: cargo build --profile diag -p victory --features diagnostics --target x86_64-pc-windows-msvc
+
+      - name: Upload diag exe
+        if: ${{ inputs.profile == 'diag' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: victory-diag-windows-x64
+          path: |
+            target/x86_64-pc-windows-msvc/diag/victory.exe
+            target/x86_64-pc-windows-msvc/diag/victory.pdb
+            target/x86_64-pc-windows-msvc/diag/*.dll
           if-no-files-found: error
