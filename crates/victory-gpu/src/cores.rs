@@ -500,7 +500,10 @@ fn helper_priority() -> Option<i32> {
 
 fn ask(what: &str, from: u32) {
     use windows_sys::Win32::System::Threading::{GetCurrentThread, SetThreadPriority};
-    if let Some(priority) = helper_priority() {
+    // The many translating threads (stage 3 callers) stay at normal priority: raised
+    // alike they outnumber the cores and starve the relay and submit threads a frame
+    // waits for (a relay span of 40-69 ms ran 4-6 ms of it on the CPU).
+    if let Some(priority) = helper_priority().filter(|_| from < 3) {
         // SAFETY: this thread's own priority.
         let set = unsafe { SetThreadPriority(GetCurrentThread(), priority) } != 0;
         tracing::debug!(what, priority, set, "the thread's priority (VICTORY_HELPER_PRIORITY)");

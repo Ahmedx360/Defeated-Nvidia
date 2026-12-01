@@ -205,7 +205,37 @@ fn block_until(this: This, value: u64) -> HRESULT {
     };
     // What the title gave its queues before goes to the card first.
     crate::queue::before_sync();
-    settle();
+    // Not queued behind a long submission: if the submission lock is taken, the
+    // fence is given a moment to be reached by whoever holds it, and the loop
+    // below settles as before once that is over (VICTORY_FENCE_QUEUE=1: queue
+    // at once, as before).
+    static QUEUE: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
+    let queue = *QUEUE.get_or_init(|| std::env::var("VICTORY_FENCE_QUEUE").is_ok_and(|v| v == "1"));
+    if queue {
+        settle();
+    } else if crate::host::late() && !crate::host::settle_for_fence_try() {
+        let patience = Instant::now() + Duration::from_millis(4);
+        loop {
+            let current = fence.value.load(Ordering::Acquire);
+            let now = Instant::now();
+            if current >= value || now >= patience {
+                break;
+            }
+            // SAFETY: waits on the fence's value until a signal wakes it
+            // (`WakeByAddressAll` in `set`) or the patience is over.
+            unsafe {
+                windows_sys::Win32::System::Threading::WaitOnAddress(
+                    (&raw const fence.value).cast(),
+                    (&raw const current).cast(),
+                    size_of::<u64>(),
+                    (patience - now).as_millis().max(1) as u32,
+                );
+            }
+        }
+        if !reached() {
+            settle();
+        }
+    }
     crate::queue::release_held(false);
     let start = Instant::now();
     let mut forced = false;

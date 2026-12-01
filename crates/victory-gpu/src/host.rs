@@ -7151,6 +7151,55 @@ pub(crate) fn settle_for_fence() {
     settle_now(WHY_FENCE);
 }
 
+/// [`settle_for_fence`] without queueing behind the submission lock: false
+/// when another thread holds it (the submitting thread keeps it for tens of
+/// milliseconds while the title's threads, each blocked on a fence, piled up
+/// behind it: a lock convoy, 740 waits and 9.7 s in one 6-frame timeline).
+/// Nothing was settled then.
+pub(crate) fn settle_for_fence_try() -> bool {
+    if !late() {
+        return true;
+    }
+    let Some(host) = host() else {
+        return true;
+    };
+    match host.submitted.try_lock() {
+        Ok(mut submitted) => host.settle(&mut submitted, WHY_FENCE),
+        Err(std::sync::TryLockError::Poisoned(e)) => {
+            let mut submitted = e.into_inner();
+            host.settle(&mut submitted, WHY_FENCE)
+        }
+        Err(std::sync::TryLockError::WouldBlock) => return false,
+    }
+    true
+}
+
+/// `n` dynamic descriptor slots of `heap` once something has given slots back,
+/// or None. The slots are held by lists in the air: with the relay (which lands
+/// them and never takes the submission lock) this waits for the next landing
+/// and tries again, rather than settling everything under the submission lock
+/// as [`settle_for_fence`] does, where the translating threads queued up to
+/// 85 ms behind the submitting thread (about 80 refused tables a frame in the
+/// world). `VICTORY_SLOTS_SETTLE=1`: settle as before.
+pub(crate) fn dynamic_after_landing(heap: &crate::descriptor::host::HostHeap, n: u32) -> Option<u32> {
+    static SETTLE: OnceLock<bool> = OnceLock::new();
+    let settle = *SETTLE.get_or_init(|| std::env::var("VICTORY_SLOTS_SETTLE").is_ok_and(|v| v == "1"));
+    if late() && relay() && !settle {
+        for _ in 0..8 {
+            if line().lists == 0 {
+                break;
+            }
+            let landed = FINISHED.load(Ordering::Acquire);
+            relay_wait(WHY_MOST, |line| line.lists == 0 || FINISHED.load(Ordering::Acquire) > landed);
+            if let Some(first) = heap.dynamic(n) {
+                return Some(first);
+            }
+        }
+    }
+    settle_for_fence();
+    heap.dynamic(n)
+}
+
 /// Resets the host lists of settled flights and keeps them for reuse, as
 /// a queue does for the lists it ran (`crate::list::recycle`).
 fn land() {
