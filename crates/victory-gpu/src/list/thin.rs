@@ -282,6 +282,17 @@ static BACKS: Mutex<Vec<usize>> = Mutex::new(Vec::new());
 static CHUNKS: AtomicU64 = AtomicU64::new(0);
 static STATS: [AtomicU64; 6] = [const { AtomicU64::new(0) }; 6];
 
+/// Command-list calls by category since the last frame-rate line. Each list
+/// worker accumulates its mix locally and adds it once per translated stream,
+/// so this diagnostic does not put an atomic operation on every draw.
+static COMMAND_MIX: [AtomicU64; 6] = [const { AtomicU64::new(0) }; 6];
+const MIX_DRAW: usize = 0;
+const MIX_INDIRECT: usize = 1;
+const MIX_DISPATCH: usize = 2;
+const MIX_COPY: usize = 3;
+const MIX_BARRIER: usize = 4;
+const MIX_STATE: usize = 5;
+
 fn held<T>(m: &Mutex<T>) -> std::sync::MutexGuard<'_, T> {
     m.lock().unwrap_or_else(|e| e.into_inner())
 }
@@ -548,6 +559,7 @@ pub(crate) fn line(frames: f64) {
         return;
     }
     let s: Vec<f64> = STATS.iter().map(|s| s.swap(0, Relaxed) as f64 / frames).collect();
+    let mix: Vec<f64> = COMMAND_MIX.iter().map(|n| n.swap(0, Relaxed) as f64 / frames).collect();
     tracing::info!(
         "list calls translated by threads of ours per frame (VICTORY_THIN): {:.0} in {:.1} ms (all threads), {:.1} lists, {:.1} pieces; left in the middle {:.2}; bake draws translated at the call {:.2} ({:.0} since the last line), the title waited {:.2} ms a frame before them (VICTORY_THIN_BAKE={}); repeated state calls left out {:.0}",
         s[0],
@@ -560,6 +572,15 @@ pub(crate) fn line(frames: f64) {
         s[5] / 1000.0,
         in_order(),
         REPEATS.swap(0, Relaxed) as f64 / frames
+    );
+    tracing::info!(
+        "translated command mix per frame (VICTORY_THIN): {:.0} direct draws, {:.0} ExecuteIndirect, {:.0} dispatches (including mesh), {:.0} copies or resolves, {:.0} barriers or syncs, {:.0} state or other calls",
+        mix[MIX_DRAW],
+        mix[MIX_INDIRECT],
+        mix[MIX_DISPATCH],
+        mix[MIX_COPY],
+        mix[MIX_BARRIER],
+        mix[MIX_STATE],
     );
     #[cfg(feature = "diagnostics")]
     if repeat::on() {
@@ -1037,6 +1058,7 @@ impl Drop for Quiet {
 /// closed it. Once `left` says so only what must not be lost is done.
 fn translate(list: This, stream: &[u64], left: impl Fn() -> bool) -> (u64, bool) {
     let (mut i, mut calls, mut closed) = (0, 0, false);
+    let mut mix = [0u64; 6];
     let mut skip = left();
     let share = super::wait_share();
     let _quiet = share.then(|| {
@@ -1048,6 +1070,23 @@ fn translate(list: This, stream: &[u64], left: impl Fn() -> bool) -> (u64, bool)
         let w = &stream[i + 1..i + 1 + len];
         i += 1 + len;
         calls += 1;
+        let kind = match op {
+            n if n == Plain::DRAW as u64 || n == Plain::DRAW_INDEXED as u64 => MIX_DRAW,
+            n if n == Plain::EXECUTE_INDIRECT as u64 => MIX_INDIRECT,
+            n if n == Plain::DISPATCH as u64
+                || n == Plain::DISPATCH_X as u64
+                || n == Plain::DISPATCH_MESH as u64
+                || n == Plain::DISPATCH_MESH_X as u64 => MIX_DISPATCH,
+            n if n == Plain::COPY_BUFFER as u64
+                || n == Plain::COPY_RESOURCE as u64
+                || n == Plain::COPY_RESOURCE_X as u64
+                || n == Plain::COPY_MEMORY as u64
+                || n == Plain::RESOLVE as u64
+                || n == COPY_TEXTURE => MIX_COPY,
+            n if n == BARRIER || n == BARRIER_GROUPS || n == Plain::SYNC as u64 => MIX_BARRIER,
+            _ => MIX_STATE,
+        };
+        mix[kind] += 1;
         if calls % 64 == 0 {
             skip = left();
         }
@@ -1162,6 +1201,9 @@ fn translate(list: This, stream: &[u64], left: impl Fn() -> bool) -> (u64, bool)
             }
             _ => {}
         }
+    }
+    for (i, count) in mix.into_iter().enumerate() {
+        COMMAND_MIX[i].fetch_add(count, Relaxed);
     }
     (calls, closed)
 }
