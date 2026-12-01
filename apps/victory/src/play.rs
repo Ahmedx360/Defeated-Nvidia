@@ -99,6 +99,9 @@ const SETTINGS: &[(&str, &str)] = &[
     // USER TEST BUILD 2026-12-01: off while the rainbow-texture fault is bisected.
     // ("VICTORY_OFF_LINE", "1"),
     ("VICTORY_MAP_THREADS", "1"),
+    // The outdoor stream repeats many exact state setters. Drop adjacent duplicates
+    // before list translation; draws, dispatches, copies and barriers remain intact.
+    ("VICTORY_THIN_COALESCE", "1"),
     // A frame's texture passes within 8 ms together; helpers woken at each submission's start
     // (foxhound 0.2.0-pre.4, from its PR #13; its launcher sets 8 and 1)
     ("VICTORY_TEXSPK_PASS_MS", "8"),
