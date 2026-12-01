@@ -4,27 +4,22 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths:
-      - "victory-nvidia/**"
-      - ".github/workflows/build.yml"
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
 
 jobs:
   build:
     runs-on: windows-latest
     timeout-minutes: 120
-    defaults:
-      run:
-        working-directory: victory-nvidia
     steps:
       - uses: actions/checkout@v4
 
-      # Reads victory-nvidia/rust-toolchain.toml (pinned version + msvc target)
+      # Reads rust-toolchain.toml (pinned version + msvc target)
       - name: Install Rust toolchain
         run: rustup toolchain install
 
       - uses: Swatinem/rust-cache@v2
-        with:
-          workspaces: victory-nvidia
 
       - name: Build release
         run: cargo build --release --locked -p victory
@@ -33,5 +28,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: victory-exe
-          path: victory-nvidia/target/release/victory.exe
+          path: target/release/victory.exe
           if-no-files-found: error
