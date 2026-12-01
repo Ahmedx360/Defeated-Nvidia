@@ -116,8 +116,8 @@ const SETTINGS: &[(&str, &str)] = &[
     ("VICTORY_TEXTURE_NO_WAIT", "1"),
     ("VICTORY_TEXTURE_CATCHUP", "1"),
     ("VICTORY_TEXTURE_STAGE_MS", "24"),
-    // Off again (2026-11-28) while foliage flickers in play: was "auto".
-    ("VICTORY_LEVELS_ON_DEMAND", "0"),
+    // TEST BRANCH: measure on-demand mip residency on 8 GiB cards; check the known foliage-flicker risk.
+    ("VICTORY_LEVELS_ON_DEMAND", "1"),
     // Off while foliage flickers in the combined build (#1006 with wave 1, 2026-11-28).
     ("VICTORY_PRELUDE_UPLOADS", "1"),
     ("VICTORY_SHOW_NEW_LATER", "1"),
