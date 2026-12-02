@@ -926,6 +926,12 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
             s.insert(k.clone(), v.clone());
         }
     }
+    if series_s {
+        // The saved F1 file may carry VICTORY_SYNC_FINE=0 from an older experiment.
+        // Keep small descriptor-sync jobs in the Series S profile; --set can still override below.
+        set("VICTORY_SYNC_FINE", "1");
+        set("VICTORY_HEAP_HOOKS", "1");
+    }
     // One row for both kinds of ray tracing; `--set` below still sets either.
     if let Some(rt) = saved(RT).filter(|r| ["off", "software", "hardware"].contains(r)) {
         s.remove("VICTORY_BVH_BUILDER");

@@ -282,6 +282,12 @@ foreach ($k in $menu.Keys) {
     if ($k -eq 'VICTORY_TEXTURE_ROOM_PERCENT') { $settings.Remove('VICTORY_FRAMEGEN_ROOM_RESERVE') }
     if ($menu[$k]) { $settings[$k] = $menu[$k] } else { $settings.Remove($k) }
 }
+if ($SeriesS) {
+    # The saved F1 file may carry VICTORY_SYNC_FINE=0 from an older experiment.
+    # Keep the fine descriptor-sync schedule in this profile; -More can still override below.
+    $settings.VICTORY_SYNC_FINE = '1'
+    $settings.VICTORY_HEAP_HOOKS = '1'
+}
 # -More: a hashtable from a PowerShell window, or NAME=VALUE strings where one cannot be written
 # (Steam's launch options, and anything else that starts this with -File, hand the arguments over
 # as they were typed).
