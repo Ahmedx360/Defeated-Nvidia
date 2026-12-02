@@ -2763,12 +2763,20 @@ impl QueueOp {
 const QUEUE_SEEN_BITS: usize = 4096;
 const QUEUE_SEEN_WORDS: usize = QUEUE_SEEN_BITS / 64;
 
-#[derive(Default)]
 pub(crate) struct QueueBatch {
     ops: Vec<QueueOp>,
     /// Exact-checked 4096-bit filter. A sequential run of up to 4096 slots
     /// has no collisions, unlike the former 64-bit filter at 256-op batches.
     seen_bits: [u64; QUEUE_SEEN_WORDS],
+}
+
+impl Default for QueueBatch {
+    fn default() -> Self {
+        Self {
+            ops: Vec::new(),
+            seen_bits: [0; QUEUE_SEEN_WORDS],
+        }
+    }
 }
 
 /// The batch size for [QueueBatch]: ops accumulated before the texture
