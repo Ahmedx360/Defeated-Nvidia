@@ -600,7 +600,8 @@ const PRESETS: [&str; 7] = ["custom", "ultra", "low", "medium", "high", "veryhig
 /// those two lines of an older file stand.
 const RT: &str = "VICTORY_MENU_RT";
 /// What ULTRA PERFORMANCE turns off: ray tracing (both kinds), the water light, the light,
-/// reflection and fog estimates, repainted textures, the gray shadow lift.
+/// reflection and fog estimates, the gray shadow lift. (Repainted textures stay on their
+/// Series S setting, VICTORY_PAINTED_EVERY=12, which ULTRA always gets.)
 const ULTRA_OFF: &[&str] = &[
     "VICTORY_BVH_BUILDER",
     "VICTORY_HW_RT",
@@ -608,7 +609,6 @@ const ULTRA_OFF: &[&str] = &[
     "VICTORY_AMBIENT",
     "VICTORY_AMBIENT_SPECULAR",
     "VICTORY_AMBIENT_AIR",
-    "VICTORY_PAINTED_EVERY",
     "VICTORY_SHADOW_LIFT",
 ];
 /// ... the card memory it keeps under (6 GB in all, at most 1.5 GB of it for the title's
@@ -2363,6 +2363,7 @@ VICTORY_MENU_ULTRA=1
             assert!(!s.contains_key(*k), "{k} still set");
         }
         assert_eq!(get("VICTORY_LEAVE_OUT"), Some(ULTRA_LEAVE_OUT));
+        assert_eq!(get("VICTORY_PAINTED_EVERY"), Some("12"));
         assert_eq!((get("VICTORY_VRAM_BUDGET_MB"), get("VICTORY_MEMORY_CARD_MB")), (Some("6144"), Some("1536")));
         assert_eq!(get("VICTORY_MENU_ULTRA"), Some("1"));
         // Off, the rows count again.
