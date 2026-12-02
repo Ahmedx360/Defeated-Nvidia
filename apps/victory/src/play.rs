@@ -916,6 +916,7 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
     }
     let mut set = |k: &str, v: &str| drop(s.insert(k.to_owned(), v.to_owned()));
     set("VICTORY_FRAME_INTERVAL_US", &(1_000_000.0 / f64::from(fps)).round().to_string());
+    drop(set);
     for (k, v) in menu.iter().filter(|(k, _)| !k.starts_with("VICTORY_MENU_")) {
         if k == "VICTORY_TEXTURE_ROOM_PERCENT" {
             s.remove("VICTORY_FRAMEGEN_ROOM_RESERVE");
@@ -927,10 +928,15 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
         }
     }
     if series_s {
-        // The saved F1 file may carry VICTORY_SYNC_FINE=0 from an older experiment.
-        // Keep small descriptor-sync jobs in the Series S profile; --set can still override below.
-        set("VICTORY_SYNC_FINE", "1");
-        set("VICTORY_HEAP_HOOKS", "1");
+        // Saved F1 switches are merged above; keep the tested Series S CPU/memory path unless --set opts out.
+        s.insert("VICTORY_SYNC_FINE".to_owned(), "1".to_owned());
+        s.insert("VICTORY_HEAP_HOOKS".to_owned(), "1".to_owned());
+        s.insert("VICTORY_SUBMIT_PIPE".to_owned(), "1".to_owned());
+        s.insert("VICTORY_WATCH_PIPE_EPOCH".to_owned(), "1".to_owned());
+        // Larger descriptor mirror batches amortise the hot texture-queue lock.
+        s.insert("VICTORY_QUEUE_BATCH_MAX".to_owned(), "256".to_owned());
+        // Log the local-memory composition beside DXGI's budget/usage each second.
+        s.insert("VICTORY_CARD_BREAKDOWN".to_owned(), "1".to_owned());
     }
     // One row for both kinds of ray tracing; `--set` below still sets either.
     if let Some(rt) = saved(RT).filter(|r| ["off", "software", "hardware"].contains(r)) {

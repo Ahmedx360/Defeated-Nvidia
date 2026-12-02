@@ -2758,14 +2758,17 @@ impl QueueOp {
 }
 
 /// Per-loop buffer of [`TextureQueue`] `WRITE` operations flushed under a
-/// single lock acquisition once [`QueueBatch::LIMIT`] ops accumulate or when
+/// single lock acquisition once [`queue_batch_max`] ops accumulate or when
 /// flushed explicitly (prefer [`QueueFlusher`] so early returns always flush).
+const QUEUE_SEEN_BITS: usize = 4096;
+const QUEUE_SEEN_WORDS: usize = QUEUE_SEEN_BITS / 64;
+
 #[derive(Default)]
 pub(crate) struct QueueBatch {
     ops: Vec<QueueOp>,
-    /// 64-bit bloom filter of `1u64 << (index & 63)` for buffered ops: zero
-    /// false positives for sequential ranges up to [`Self::LIMIT`].
-    seen_bits: u64,
+    /// Exact-checked 4096-bit filter. A sequential run of up to 4096 slots
+    /// has no collisions, unlike the former 64-bit filter at 256-op batches.
+    seen_bits: [u64; QUEUE_SEEN_WORDS],
 }
 
 /// The batch size for [QueueBatch]: ops accumulated before the texture
@@ -2786,13 +2789,19 @@ impl QueueBatch {
     #[allow(dead_code)] // referenced in test comments; flush trigger uses queue_batch_max()
     const LIMIT: usize = 64;
 
+    fn note_slot(&mut self, index: u32) {
+        let slot = index as usize & (QUEUE_SEEN_BITS - 1);
+        self.seen_bits[slot >> 6] |= 1u64 << (slot & 63);
+    }
+
     fn has_slot(&self, index: u32) -> bool {
-        let bit = 1u64 << (index & 63);
-        self.seen_bits & bit != 0 && self.ops.iter().any(|op| op.index() == index)
+        let slot = index as usize & (QUEUE_SEEN_BITS - 1);
+        let bit = 1u64 << (slot & 63);
+        self.seen_bits[slot >> 6] & bit != 0 && self.ops.iter().any(|op| op.index() == index)
     }
 
     fn push(&mut self, host: &HostHeap, op: QueueOp) {
-        self.seen_bits |= 1u64 << (op.index() & 63);
+        self.note_slot(op.index());
         self.ops.push(op);
         if self.ops.len() >= queue_batch_max() {
             self.flush(host);
@@ -2833,7 +2842,7 @@ impl QueueBatch {
             }
             *count = 0;
         };
-        self.seen_bits = 0;
+        self.seen_bits = [0; QUEUE_SEEN_WORDS];
         let mut applied = [None; Self::LIMIT];
         let mut count = 0usize;
         for op in self.ops.drain(..) {
@@ -11395,12 +11404,12 @@ void main() {
             QueueOp::Write { index: 4, state: 1, frame: 12, due: 0, seen: true },
             QueueOp::Write { index: 6, state: 1, frame: 12, due: 15, seen: false },
         ] {
-            batch.seen_bits |= 1u64 << (op.index() & 63);
+            batch.note_slot(op.index());
             batch.ops.push(op);
         }
         assert!(batch.has_slot(2) && batch.has_slot(6) && !batch.has_slot(7));
         batch.apply(&mut q, &[]);
-        assert!(batch.ops.is_empty() && batch.seen_bits == 0);
+        assert!(batch.ops.is_empty() && batch.seen_bits.iter().all(|&word| word == 0));
 
         // Slot 2 survived because `w2_old != w2_new`; slot 3 was removed;
         // slot 4 kept its original write (`seen = true`); slot 6 was inserted.
@@ -11449,6 +11458,37 @@ void main() {
         for slot in 0..80u32 {
             assert_eq!(a.texture_slot_write(slot), b.texture_slot_write(slot));
         }
+    }
+
+    /// The larger Series S batch's filter must not miss slots and must
+    /// reject a hash collision unless the exact slot is present.
+    #[test]
+    fn queue_batch_seen_filter_handles_large_batches_and_collisions() {
+        let mut batch = QueueBatch::default();
+        for index in 0..256u32 {
+            batch.note_slot(index);
+            batch.ops.push(QueueOp::Write {
+                index,
+                state: 0,
+                frame: 1,
+                due: 1,
+                seen: false,
+            });
+        }
+        for index in 0..256u32 {
+            assert!(batch.has_slot(index), "missed queued slot {index}");
+        }
+        // 4096 aliases slot 0 in the filter, but the exact scan must reject it.
+        assert!(!batch.has_slot(4096));
+        batch.note_slot(8192);
+        batch.ops.push(QueueOp::Write {
+            index: 8192,
+            state: 0,
+            frame: 1,
+            due: 1,
+            seen: false,
+        });
+        assert!(batch.has_slot(8192));
     }
 
     /// `VICTORY_DUE_INDEX=1` (`DueBuckets`) must match the default flat

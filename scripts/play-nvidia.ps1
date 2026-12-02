@@ -283,10 +283,16 @@ foreach ($k in $menu.Keys) {
     if ($menu[$k]) { $settings[$k] = $menu[$k] } else { $settings.Remove($k) }
 }
 if ($SeriesS) {
-    # The saved F1 file may carry VICTORY_SYNC_FINE=0 from an older experiment.
-    # Keep the fine descriptor-sync schedule in this profile; -More can still override below.
+    # Saved F1 values are merged above; keep the measured Series S sync path unless -More opts out.
     $settings.VICTORY_SYNC_FINE = '1'
     $settings.VICTORY_HEAP_HOOKS = '1'
+    $settings.VICTORY_SUBMIT_PIPE = '1'
+    $settings.VICTORY_WATCH_PIPE_EPOCH = '1'
+    $settings.VICTORY_RANGE_MEMO = '1'
+    # 256 operations amortise the hot texture-queue lock; the 4096-bit seen filter avoids sequential collisions.
+    $settings.VICTORY_QUEUE_BATCH_MAX = '256'
+    # Attribute the 8 GB adapter's over-budget usage by resource class in the next log.
+    $settings.VICTORY_CARD_BREAKDOWN = '1'
 }
 # -More: a hashtable from a PowerShell window, or NAME=VALUE strings where one cannot be written
 # (Steam's launch options, and anything else that starts this with -File, hand the arguments over
