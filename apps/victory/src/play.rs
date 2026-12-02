@@ -932,6 +932,9 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
         s.insert("VICTORY_QUEUE_BATCH_MAX".to_owned(), "256".to_owned());
         // Log the local-memory composition beside DXGI's budget/usage each second.
         s.insert("VICTORY_CARD_BREAKDOWN".to_owned(), "1".to_owned());
+        // Keep the texture page-fault safety wait, but do not synchronously wait for plain scratch/upload buffers.
+        // The measured RTX 5050 run was started by victory.exe (not the PowerShell launcher), so it missed this default.
+        s.insert("VICTORY_WAIT_RESIDENT".to_owned(), "textures".to_owned());
     }
     // One row for both kinds of ray tracing; `--set` below still sets either.
     if let Some(rt) = saved(RT).filter(|r| ["off", "software", "hardware"].contains(r)) {
