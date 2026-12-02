@@ -842,6 +842,11 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
 
     let mut s: BTreeMap<String, String> = SETTINGS.iter().map(|(k, v)| ((*k).to_owned(), (*v).to_owned())).collect();
     let mut set = |k: &str, v: &str| drop(s.insert(k.to_owned(), v.to_owned()));
+    // Series S: a texture the title paints through another view is looked at every 12 frames
+    // once found changed (VICTORY_PAINTED_EVERY, see painted_every()), not on the schedule.
+    if series_s {
+        set("VICTORY_PAINTED_EVERY", "12");
+    }
     if !series_s {
         match res {
             "1440" => set("VICTORY_NATIVE_1440P", "1"),
@@ -2284,6 +2289,16 @@ mod tests {
         }
         assert!(stale_switch("VICTORY_PRELOAD"));
         assert!(stale_switch("VICTORY_LOG_FILE"));
+    }
+
+    #[test]
+    fn series_s_looks_at_painted_textures_every_twelve_frames() {
+        let mut o = options();
+        o.series_s = true;
+        let (s, _) = settings(&o, &[], Some(Path::new("x")));
+        assert_eq!(s.get("VICTORY_PAINTED_EVERY").map(String::as_str), Some("12"));
+        let (s, _) = settings(&options(), &[], Some(Path::new("x")));
+        assert!(!s.contains_key("VICTORY_PAINTED_EVERY"));
     }
 
     #[test]
