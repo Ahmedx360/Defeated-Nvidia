@@ -1,0 +1,1045 @@
+6 frames in 641.6 ms (106.9 ms a frame); 113267 events
+
+frame of 66.1 ms, present on 8820 (victory-image-b99f876b74d4a77f+0x2215ea1): the chain it came out of, by cause
+    36.58 ms  outside our spans on 14332 "victory-watch-pipe"
+     8.59 ms  ExecuteCommandLists
+     4.82 ms  woken, not running yet
+     3.73 ms  submit: the lists' steps
+     2.06 ms  copies in the card's memory: the list
+     1.62 ms  a copy's refresh
+     1.01 ms  submit: copies in the card's memory
+     0.85 ms  the frame meter
+     0.82 ms  outside our spans on 18472 "victory-submit"
+     0.81 ms  work spread over threads
+     0.71 ms  landing: spread over threads
+     0.71 ms  a landing's job
+     0.50 ms  the host's Present call
+     0.47 ms  refreshes of copies
+     0.41 ms  a scoped job for another thread
+     0.31 ms  submit: title bytes under flights' writes
+     0.29 ms  the line: submissions joined
+     0.26 ms  submit: refreshes ahead of writes
+     0.22 ms  submit: sending
+     0.19 ms  kernel: GetWriteWatch
+     0.18 ms  submit: noting what is in the air
+     0.16 ms  submit: upscaling bookkeeping
+     0.15 ms  the line: a present
+     0.14 ms  submit: asking the write watch
+
+frame of 163.8 ms, present on 8820 (victory-image-b99f876b74d4a77f+0x2215ea1): the chain it came out of, by cause
+    43.81 ms  the card running submissions
+    29.96 ms  submit: copies in the card's memory
+    17.09 ms  a copy's refresh
+    10.80 ms  submit: the lists' steps
+    10.44 ms  a texture's refresh
+     8.08 ms  woken, not running yet
+     6.27 ms  submit: the sweep
+     4.09 ms  copies in the card's memory: the list
+     3.60 ms  streaming: a request
+     3.54 ms  sent, the card not started yet
+     3.50 ms  the line: a present
+     2.24 ms  a landing's job
+     2.15 ms  ExecuteCommandLists
+     2.04 ms  outside our spans on 14332 "victory-watch-pipe"
+     1.97 ms  work spread over threads
+     1.80 ms  kernel: GetWriteWatch
+     1.64 ms  a scoped job for another thread
+     1.38 ms  submit: upscaling bookkeeping
+     1.20 ms  outside our spans on 18472 "victory-submit"
+     1.07 ms  submit: refreshes ahead of writes
+     0.99 ms  landing: what is to be looked through
+     0.79 ms  refreshes of copies
+     0.78 ms  submit: title bytes under flights' writes
+     0.58 ms  the line: submissions joined
+
+frame of 89.7 ms, present on 8820 (victory-image-b99f876b74d4a77f+0x2215ea1): the chain it came out of, by cause
+    75.20 ms  streaming: a request
+     2.77 ms  submit: the lists' steps
+     2.68 ms  a copy's refresh
+     1.57 ms  a texture's refresh
+     0.85 ms  ExecuteCommandLists
+     0.78 ms  submit: copies in the card's memory
+     0.56 ms  work spread over threads
+     0.53 ms  submit: upscaling bookkeeping
+     0.49 ms  copies in the card's memory: the list
+     0.47 ms  outside our spans on 14332 "victory-watch-pipe"
+     0.44 ms  submit: asking the write watch
+     0.44 ms  submit: title bytes under flights' writes
+     0.41 ms  woken, not running yet
+     0.41 ms  outside our spans on 18472 "victory-submit"
+     0.37 ms  a scoped job for another thread
+     0.29 ms  kernel: GetWriteWatch
+     0.21 ms  refreshes of copies
+     0.21 ms  the line: submissions joined
+     0.17 ms  submit: refreshes ahead of writes
+     0.16 ms  the line: a present
+     0.13 ms  submit: noting what is in the air
+     0.09 ms  a landing's job
+     0.09 ms  kernel: VirtualProtect
+     0.09 ms  outside our spans on 14552 "dstorage 0"
+
+frame of 96.0 ms, present on 8820 (victory-image-b99f876b74d4a77f+0x2215ea1): the chain it came out of, by cause
+    18.77 ms  streaming: a request
+    16.99 ms  woken, not running yet
+    14.49 ms  the card running submissions
+     7.08 ms  submit: the lists' steps
+     5.69 ms  a copy's refresh
+     5.54 ms  copies in the card's memory: the list
+     2.94 ms  ExecuteCommandLists
+     2.73 ms  a landing's job
+     2.33 ms  submit: copies in the card's memory
+     1.99 ms  kernel: GetWriteWatch
+     1.93 ms  steps on the card: chosen
+     1.35 ms  outside our spans on 14332 "victory-watch-pipe"
+     1.20 ms  outside our spans on 18472 "victory-submit"
+     1.10 ms  a scoped job for another thread
+     0.97 ms  submit: refreshes ahead of writes
+     0.95 ms  the line: a present
+     0.92 ms  work spread over threads
+     0.74 ms  refreshes of copies
+     0.68 ms  the card's copy queue
+     0.63 ms  submit: upscaling bookkeeping
+     0.59 ms  the line: submissions joined
+     0.58 ms  kernel: VirtualProtect
+     0.54 ms  outside our spans on 728 "victory-under-3"
+     0.50 ms  submit: title bytes under flights' writes
+
+frame of 117.1 ms, present on 8820 (victory-image-b99f876b74d4a77f+0x2215ea1): the chain it came out of, by cause
+    79.88 ms  streaming: a request
+     8.57 ms  a copy's refresh
+     6.38 ms  submit: the lists' steps
+     3.51 ms  work spread over threads
+     2.11 ms  copies in the card's memory: the list
+     1.99 ms  woken, not running yet
+     1.49 ms  ExecuteCommandLists
+     1.44 ms  outside our spans on 18472 "victory-submit"
+     1.35 ms  a texture's refresh
+     1.34 ms  outside our spans on 14332 "victory-watch-pipe"
+     1.27 ms  submit: copies in the card's memory
+     1.05 ms  a scoped job for another thread
+     0.90 ms  submit: upscaling bookkeeping
+     0.68 ms  refreshes of copies
+     0.64 ms  kernel: GetWriteWatch
+     0.55 ms  submit: refreshes ahead of writes
+     0.51 ms  submit: title bytes under flights' writes
+     0.48 ms  the line: submissions joined
+     0.46 ms  a landing's job
+     0.41 ms  submit: noting what is in the air
+     0.39 ms  submit: asking the write watch
+     0.30 ms  landing: spread over threads
+     0.25 ms  kernel: VirtualProtect
+     0.20 ms  outside our spans on 14552 "dstorage 0"
+
+frame of 108.9 ms, present on 8820 (victory-image-b99f876b74d4a77f+0x2215ea1): the chain it came out of, by cause
+    45.88 ms  the card running submissions
+    21.15 ms  woken, not running yet
+     9.04 ms  submit: the lists' steps
+     5.53 ms  the line: a present
+     3.85 ms  work spread over threads
+     3.62 ms  copies in the card's memory: the list
+     3.10 ms  a landing's job
+     2.05 ms  a copy's refresh
+     1.60 ms  copies in the card's memory: what changed
+     1.55 ms  ExecuteCommandLists
+     1.36 ms  the card between submissions
+     1.35 ms  submit: title bytes under flights' writes
+     1.10 ms  the card was done, the wait not over yet
+     1.06 ms  a scoped job for another thread
+     1.05 ms  submit: copies in the card's memory
+     0.94 ms  submit: refreshes ahead of writes
+     0.69 ms  outside our spans on 14332 "victory-watch-pipe"
+     0.61 ms  outside our spans on 18472 "victory-submit"
+     0.54 ms  refreshes of copies
+     0.42 ms  kernel: VirtualProtect
+     0.40 ms  the line: submissions joined
+     0.33 ms  kernel: GetWriteWatch
+     0.32 ms  landing: spread over threads
+     0.21 ms  copies in the card's memory: taken
+
+the chain back through all frames, per frame, by cause
+    25.46 ms  the card running submissions
+    17.05 ms  streaming: a request
+    10.75 ms  woken, not running yet
+     7.86 ms  a copy's refresh
+     6.95 ms  outside our spans on 14332 "victory-watch-pipe"
+     6.38 ms  submit: copies in the card's memory
+     5.85 ms  submit: the lists' steps
+     2.82 ms  copies in the card's memory: the list
+     2.70 ms  ExecuteCommandLists
+     2.36 ms  a texture's refresh
+     2.14 ms  work spread over threads
+     1.69 ms  the line: a present
+     1.62 ms  a landing's job
+     1.50 ms  steps on the card: chosen
+     1.05 ms  submit: the sweep
+     0.91 ms  sent, the card not started yet
+     0.91 ms  a scoped job for another thread
+     0.84 ms  kernel: GetWriteWatch
+     0.84 ms  submit: refreshes ahead of writes
+     0.77 ms  outside our spans on 18472 "victory-submit"
+     0.64 ms  submit: upscaling bookkeeping
+     0.62 ms  submit: title bytes under flights' writes
+     0.49 ms  refreshes of copies
+     0.48 ms  the card between submissions
+     0.41 ms  landing: spread over threads
+     0.38 ms  the line: submissions joined
+     0.35 ms  copies in the card's memory: what changed
+     0.33 ms  kernel: VirtualProtect
+     0.26 ms  submit: asking the write watch
+     0.26 ms  submit: gathering what to ask about
+     0.21 ms  landing: what is to be looked through
+     0.21 ms  the card was done, the wait not over yet
+     0.20 ms  submit: noting what is in the air
+     0.17 ms  the host's Present call
+     0.17 ms  the frame meter
+     0.13 ms  copies in the card's memory: taken
+     0.13 ms  steps on the card: the list
+     0.11 ms  the card's copy queue
+     0.10 ms  steps on the card: what holds their bytes
+     0.10 ms  submit: sending
+
+by thread, per frame
+    35.47 ms  18472 "victory-submit"
+    27.07 ms  the card
+    13.20 ms  14552 "dstorage 0"
+    11.60 ms  14332 "victory-watch-pipe"
+     4.10 ms  1376 "victory-wide-1"
+     3.45 ms  17120 "victory-wide-0"
+     3.02 ms  8236 "dstorage 2"
+     2.73 ms  3136 "victory-wide-3"
+     2.44 ms  15168 "victory-wide-2"
+     0.99 ms  2568 "dstorage 1"
+     0.70 ms  728 "victory-under-3"
+     0.57 ms  18376 "victory-relay"
+     0.45 ms  11668 "victory-under-2"
+     0.30 ms  2960 "victory-under-4"
+     0.17 ms  13172 "victory-under-5"
+     0.17 ms  5956 "victory-ask-reset"
+     0.15 ms  11596 "victory-land-2"
+     0.12 ms  16516 "victory-under-1"
+     0.09 ms  9792 "victory-land-1"
+     0.05 ms  732 (victory-image-b99f876b74d4a77f+0x2215ea1)
+     0.05 ms  19364 "victory-heap-sync"
+     0.01 ms  16688 "victory-late-wait"
+     0.01 ms  2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+     0.00 ms  8820 (victory-image-b99f876b74d4a77f+0x2215ea1)
+     0.00 ms  19212 (victory-image-b99f876b74d4a77f+0x2215ea1)
+
+that chain, oldest first (parts under 0.15 ms left out; ms since the first present)
+      0.00 + 35.71  14332 "victory-watch-pipe"       outside our spans
+     35.79 +  1.50  18472 "victory-submit"           woken, not running yet
+     37.51 +  0.16  18472 "victory-submit"           a scoped job for another thread
+     37.68 +  0.42  15168 "victory-wide-2"           work spread over threads
+     38.11 +  0.16  18472 "victory-submit"           submit: the lists' steps
+     38.56 +  0.17  18472 "victory-submit"           landing: spread over threads
+     38.73 +  0.32  18472 "victory-submit"           copies in the card's memory: the list
+     39.77 +  0.65  18472 "victory-submit"           submit: the lists' steps
+     40.58 +  0.30  18472 "victory-submit"           copies in the card's memory: the list
+     41.42 +  0.15  18472 "victory-submit"           copies in the card's memory: the list
+     41.81 +  0.15  18472 "victory-submit"           outside our spans
+     43.11 +  0.63  18472 "victory-submit"           submit: the lists' steps
+     43.77 +  0.69  18472 "victory-submit"           submit: the lists' steps
+     44.66 +  0.63  18472 "victory-submit"           woken, not running yet
+     45.29 +  0.36  18472 "victory-submit"           copies in the card's memory: the list
+     45.65 +  0.35  18472 "victory-submit"           submit: copies in the card's memory
+     46.00 +  0.19  18472 "victory-submit"           ExecuteCommandLists
+     46.33 +  0.92  14332 "victory-watch-pipe"       woken, not running yet
+     47.35 +  0.19  18472 "victory-submit"           woken, not running yet
+     48.99 +  0.39  18472 "victory-submit"           landing: spread over threads
+     49.55 +  0.19  18472 "victory-submit"           submit: the lists' steps
+     49.97 +  0.18  18472 "victory-submit"           copies in the card's memory: the list
+     50.23 +  0.20  18472 "victory-submit"           ExecuteCommandLists
+     50.89 +  0.27  18472 "victory-submit"           outside our spans
+     51.25 +  0.41  14332 "victory-watch-pipe"       woken, not running yet
+     51.66 +  0.16  14332 "victory-watch-pipe"       outside our spans
+     51.93 +  0.27  18472 "victory-submit"           woken, not running yet
+     54.38 +  0.31  18472 "victory-submit"           submit: the lists' steps
+     54.76 +  0.29  18472 "victory-submit"           copies in the card's memory: the list
+     55.15 +  7.45  18472 "victory-submit"           ExecuteCommandLists
+     63.09 +  0.39  18472 "victory-submit"           submit: the lists' steps
+     63.70 +  0.21  18472 "victory-submit"           copies in the card's memory: the list
+     64.03 +  0.25  18472 "victory-submit"           ExecuteCommandLists
+     64.62 +  0.50  18472 "victory-submit"           the host's Present call
+     65.12 +  0.85  18472 "victory-submit"           the frame meter
+     66.04 +  0.19  18472 "victory-submit"           outside our spans
+     66.25 +  0.45  18472 "victory-submit"           submit: upscaling bookkeeping
+     66.70 +  0.40  14332 "victory-watch-pipe"       outside our spans
+     67.52 +  0.27  18472 "victory-submit"           submit: asking the write watch
+     67.79 +  0.38  18472 "victory-submit"           submit: title bytes under flights' writes
+     68.30 +  0.18  18472 "victory-submit"           landing: spread over threads
+     68.69 +  0.40  18472 "victory-submit"           work spread over threads
+     69.12 +  0.49  15168 "victory-wide-2"           a texture's refresh
+     69.61 +  0.30  15168 "victory-wide-2"           a texture's refresh
+     69.93 +  0.36  15168 "victory-wide-2"           a copy's refresh
+     70.35 +  0.19  3136 "victory-wide-3"            a copy's refresh
+     70.88 +  0.20  15168 "victory-wide-2"           a copy's refresh
+     71.16 +  0.42  17120 "victory-wide-0"           a copy's refresh
+     71.66 +  0.17  3136 "victory-wide-3"            a copy's refresh
+     72.09 +  0.22  1376 "victory-wide-1"            a copy's refresh
+     72.32 +  0.16  18472 "victory-submit"           a copy's refresh
+     72.48 +  0.24  18472 "victory-submit"           work spread over threads
+     73.45 +  0.21  3136 "victory-wide-3"            a copy's refresh
+     73.71 +  0.18  17120 "victory-wide-0"           a copy's refresh
+     74.51 +  0.33  3136 "victory-wide-3"            a copy's refresh
+     75.29 +  0.73  1376 "victory-wide-1"            a copy's refresh
+     76.08 +  0.18  18472 "victory-submit"           a copy's refresh
+     76.33 +  0.23  18472 "victory-submit"           work spread over threads
+     76.83 +  0.21  18472 "victory-submit"           a copy's refresh
+     77.21 +  0.54  3136 "victory-wide-3"            a copy's refresh
+     77.92 +  0.54  17120 "victory-wide-0"           a copy's refresh
+     78.54 +  0.16  17120 "victory-wide-0"           a copy's refresh
+     79.10 +  0.59  15168 "victory-wide-2"           work spread over threads
+     79.93 +  0.25  18472 "victory-submit"           submit: the lists' steps
+     80.21 +  0.47  18472 "victory-submit"           submit: the lists' steps
+     81.16 +  0.89  18472 "victory-submit"           copies in the card's memory: the list
+     82.17 +  0.19  18472 "victory-submit"           ExecuteCommandLists
+     82.37 +  0.17  18472 "victory-submit"           submit: noting what is in the air
+     82.95 +  0.21  18472 "victory-submit"           copies in the card's memory: the list
+     83.91 +  0.19  18472 "victory-submit"           submit: the lists' steps
+     84.79 +  0.92  18472 "victory-submit"           submit: the lists' steps
+     85.72 +  1.51  18472 "victory-submit"           submit: the lists' steps
+     87.33 +  0.75  18472 "victory-submit"           submit: the lists' steps
+     88.16 + 27.68  18472 "victory-submit"           submit: copies in the card's memory
+    115.84 +  0.31  18472 "victory-submit"           copies in the card's memory: taken
+    116.21 +  0.62  18472 "victory-submit"           copies in the card's memory: the list
+    116.83 +  0.65  18472 "victory-submit"           submit: copies in the card's memory
+    117.49 +  0.23  18472 "victory-submit"           ExecuteCommandLists
+    117.83 +  0.23  18472 "victory-submit"           the line: submissions joined
+    118.06 +  0.75  18472 "victory-submit"           submit: upscaling bookkeeping
+    118.81 +  3.55  14332 "victory-watch-pipe"       woken, not running yet
+    122.36 +  0.53  14332 "victory-watch-pipe"       outside our spans
+    123.62 +  0.19  5956 "victory-ask-reset"         kernel: GetWriteWatch
+    123.84 +  0.26  5956 "victory-ask-reset"         kernel: GetWriteWatch
+    124.45 +  0.66  18472 "victory-submit"           submit: refreshes ahead of writes
+    125.22 +  0.45  17120 "victory-wide-0"           a scoped job for another thread
+    125.67 +  0.27  18472 "victory-submit"           woken, not running yet
+    125.98 +  0.33  1376 "victory-wide-1"            a texture's refresh
+    126.45 +  0.87  1376 "victory-wide-1"            a texture's refresh
+    127.32 +  0.85  1376 "victory-wide-1"            a texture's refresh
+    128.17 +  0.39  1376 "victory-wide-1"            a texture's refresh
+    128.59 +  0.56  1376 "victory-wide-1"            a texture's refresh
+    129.15 +  0.39  1376 "victory-wide-1"            a texture's refresh
+    129.63 +  2.13  1376 "victory-wide-1"            a texture's refresh
+    131.77 +  1.23  1376 "victory-wide-1"            a texture's refresh
+    133.17 +  2.52  1376 "victory-wide-1"            a texture's refresh
+    135.69 +  0.23  1376 "victory-wide-1"            a copy's refresh
+    135.95 +  0.39  15168 "victory-wide-2"           woken, not running yet
+    136.88 +  0.16  1376 "victory-wide-1"            a copy's refresh
+    137.11 +  0.31  15168 "victory-wide-2"           a copy's refresh
+    137.49 +  0.16  15168 "victory-wide-2"           a copy's refresh
+    137.72 +  0.42  18472 "victory-submit"           woken, not running yet
+    138.17 +  0.24  14552 "dstorage 0"               woken, not running yet
+    138.41 +  3.53  14552 "dstorage 0"               streaming: a request
+    142.32 +  0.22  17120 "victory-wide-0"           a copy's refresh
+    143.46 +  0.74  18472 "victory-submit"           woken, not running yet
+    144.46 +  0.22  1376 "victory-wide-1"            a copy's refresh
+    144.85 +  0.26  17120 "victory-wide-0"           a copy's refresh
+    145.11 +  0.20  18472 "victory-submit"           a copy's refresh
+    145.47 +  0.42  1376 "victory-wide-1"            a copy's refresh
+    146.04 +  0.22  18472 "victory-submit"           a copy's refresh
+    146.53 +  0.83  15168 "victory-wide-2"           a copy's refresh
+    147.90 +  0.97  3136 "victory-wide-3"            woken, not running yet
+    148.87 +  0.36  3136 "victory-wide-3"            a copy's refresh
+    149.41 +  0.57  3136 "victory-wide-3"            a copy's refresh
+    150.08 +  0.82  15168 "victory-wide-2"           a copy's refresh
+    150.91 +  0.28  1376 "victory-wide-1"            a scoped job for another thread
+    151.29 +  0.34  18472 "victory-submit"           submit: the lists' steps
+    151.64 +  0.18  1376 "victory-wide-1"            a scoped job for another thread
+    152.53 +  0.17  18472 "victory-submit"           submit: the lists' steps
+    152.72 +  1.02  18472 "victory-submit"           submit: the lists' steps
+    155.45 +  1.06  18472 "victory-submit"           copies in the card's memory: the list
+    156.80 +  3.54  the card                         sent, the card not started yet
+    160.33 + 34.08  the card                         the card running submissions
+    194.45 +  0.47  the card                         the card running submissions
+    194.94 +  8.44  the card                         the card running submissions
+    203.49 +  0.99  18376 "victory-relay"            landing: what is to be looked through
+    204.72 +  0.32  18376 "victory-relay"            landing: read-backs, telling the title
+    205.07 +  6.27  18472 "victory-submit"           submit: the sweep
+    211.62 +  0.29  18472 "victory-submit"           submit: the lists' steps
+    212.09 +  0.18  18472 "victory-submit"           ExecuteCommandLists
+    212.33 +  0.35  18472 "victory-submit"           outside our spans
+    213.02 +  0.60  18472 "victory-submit"           submit: the lists' steps
+    213.78 +  0.19  18472 "victory-submit"           copies in the card's memory: the list
+    214.09 +  0.15  18472 "victory-submit"           ExecuteCommandLists
+    214.25 +  0.83  the card                         the card running submissions
+    215.57 +  0.48  18472 "victory-submit"           submit: the lists' steps
+    216.16 +  0.96  18472 "victory-submit"           submit: the lists' steps
+    217.20 +  0.28  18472 "victory-submit"           copies in the card's memory: the list
+    217.48 +  0.40  18472 "victory-submit"           submit: copies in the card's memory
+    217.89 +  0.22  18472 "victory-submit"           ExecuteCommandLists
+    218.57 +  0.16  18472 "victory-submit"           copies in the card's memory: the list
+    219.63 +  0.18  18472 "victory-submit"           submit: the lists' steps
+    219.83 +  0.19  18472 "victory-submit"           submit: the lists' steps
+    220.08 +  0.23  18472 "victory-submit"           copies in the card's memory: the list
+    220.39 +  0.15  18472 "victory-submit"           ExecuteCommandLists
+    221.07 +  0.19  18472 "victory-submit"           outside our spans
+    221.77 +  0.17  18472 "victory-submit"           refreshes of copies
+    222.74 +  0.41  18472 "victory-submit"           submit: the lists' steps
+    223.18 +  0.19  18472 "victory-submit"           copies in the card's memory: the list
+    223.45 +  0.20  18472 "victory-submit"           ExecuteCommandLists
+    224.00 +  0.75  18472 "victory-submit"           submit: the lists' steps
+    224.77 +  0.17  18472 "victory-submit"           copies in the card's memory: the list
+    225.29 +  3.45  18472 "victory-submit"           the line: a present
+    229.06 +  0.54  18472 "victory-submit"           the host's Present call
+    229.60 +  0.16  18472 "victory-submit"           the frame meter
+    229.84 +  0.20  18472 "victory-submit"           outside our spans
+    230.45 +  0.31  1376 "victory-wide-1"            a texture's refresh
+    230.76 +  0.29  1376 "victory-wide-1"            a texture's refresh
+    231.19 +  0.24  1376 "victory-wide-1"            a texture's refresh
+    231.67 +  0.31  17120 "victory-wide-0"           a copy's refresh
+    232.00 +  0.17  18472 "victory-submit"           submit: the lists' steps
+    232.20 +  0.97  18472 "victory-submit"           submit: the lists' steps
+    233.18 +  0.28  18472 "victory-submit"           submit: copies in the card's memory
+    233.46 +  0.31  18472 "victory-submit"           ExecuteCommandLists
+    235.02 +  0.48  18472 "victory-submit"           submit: upscaling bookkeeping
+    236.06 +  0.42  18472 "victory-submit"           submit: asking the write watch
+    236.48 +  0.30  18472 "victory-submit"           submit: title bytes under flights' writes
+    237.05 +  0.37  18472 "victory-submit"           work spread over threads
+    237.49 +  0.37  18472 "victory-submit"           a texture's refresh
+    238.26 +  0.20  17120 "victory-wide-0"           a copy's refresh
+    238.66 +  0.40  15168 "victory-wide-2"           a copy's refresh
+    240.13 +  0.17  1376 "victory-wide-1"            a copy's refresh
+    240.52 +  0.58  18472 "victory-submit"           submit: the lists' steps
+    241.48 +  0.47  18472 "victory-submit"           copies in the card's memory: the list
+    242.23 +  0.15  18472 "victory-submit"           outside our spans
+    242.80 +  0.60  18472 "victory-submit"           submit: the lists' steps
+    243.53 +  0.20  18472 "victory-submit"           landing: spread over threads
+    243.81 +  3.04  18472 "victory-submit"           submit: copies in the card's memory
+    246.87 +  0.27  18472 "victory-submit"           copies in the card's memory: the list
+    247.27 +  0.17  18472 "victory-submit"           ExecuteCommandLists
+    247.55 +  0.19  18472 "victory-submit"           the line: submissions joined
+    247.74 +  0.42  18472 "victory-submit"           submit: upscaling bookkeeping
+    248.16 +  2.54  18472 "victory-submit"           steps on the card: chosen
+    250.74 +  4.54  18472 "victory-submit"           steps on the card: chosen
+    255.27 +  0.40  18472 "victory-submit"           steps on the card: what holds their bytes
+    255.69 +  0.38  18472 "victory-submit"           steps on the card: the list
+    256.10 +  0.19  18472 "victory-submit"           landing: spread over threads
+    256.38 +  1.05  18472 "victory-submit"           submit: gathering what to ask about
+    257.47 +  2.50  14332 "victory-watch-pipe"       woken, not running yet
+    260.05 +  2.38  18472 "victory-submit"           woken, not running yet
+    262.46 +  1.46  18472 "victory-submit"           submit: refreshes ahead of writes
+    264.00 +  0.24  18472 "victory-submit"           work spread over threads
+    264.31 +  0.81  18472 "victory-submit"           work spread over threads
+    265.45 +  0.20  1376 "victory-wide-1"            kernel: VirtualProtect
+    265.76 +  0.26  3136 "victory-wide-3"            woken, not running yet
+    266.06 +  0.56  17120 "victory-wide-0"           woken, not running yet
+    266.62 +  0.33  17120 "victory-wide-0"           a texture's refresh
+    266.96 +  0.18  18472 "victory-submit"           woken, not running yet
+    267.59 +  0.22  3136 "victory-wide-3"            a copy's refresh
+    267.95 +  0.20  3136 "victory-wide-3"            a copy's refresh
+    268.36 +  0.16  15168 "victory-wide-2"           a copy's refresh
+    268.59 +  0.16  15168 "victory-wide-2"           a copy's refresh
+    268.94 +  0.29  18472 "victory-submit"           woken, not running yet
+    269.43 +  0.23  17120 "victory-wide-0"           a copy's refresh
+    269.93 +  0.21  17120 "victory-wide-0"           a copy's refresh
+    271.84 +  0.17  17120 "victory-wide-0"           a copy's refresh
+    272.01 +  0.16  17120 "victory-wide-0"           a copy's refresh
+    272.93 +  0.77  17120 "victory-wide-0"           a copy's refresh
+    274.75 +  0.16  17120 "victory-wide-0"           a copy's refresh
+    275.43 +  0.24  17120 "victory-wide-0"           work spread over threads
+    275.95 +  0.17  3136 "victory-wide-3"            a copy's refresh
+    276.17 +  0.20  732 (victory-image-b99f876b74d4a77f+0x2215ea1) woken, not running yet
+    276.42 +  0.17  17120 "victory-wide-0"           woken, not running yet
+    276.59 +  0.15  17120 "victory-wide-0"           a copy's refresh
+    276.82 +  0.34  17120 "victory-wide-0"           work spread over threads
+    278.29 +  3.75  3136 "victory-wide-3"            woken, not running yet
+    282.25 +  0.25  18472 "victory-submit"           submit: the lists' steps
+    282.53 +  0.23  1376 "victory-wide-1"            a scoped job for another thread
+    283.48 +  0.30  18472 "victory-submit"           submit: the lists' steps
+    283.87 +  0.33  728 "victory-under-3"            woken, not running yet
+    284.74 +  0.44  18472 "victory-submit"           woken, not running yet
+    285.19 +  0.43  18472 "victory-submit"           copies in the card's memory: the list
+    285.70 +  0.16  18472 "victory-submit"           ExecuteCommandLists
+    285.86 +  1.72  the card                         sent, the card not started yet
+    287.57 + 23.50  the card                         the card running submissions
+    311.07 +  0.71  the card                         the card between submissions
+    311.77 +  0.53  the card                         the card running submissions
+    312.30 +  0.30  the card                         the card between submissions
+    312.61 +  8.97  the card                         the card running submissions
+    321.63 +  0.57  the card                         the card running submissions
+    322.28 +  0.97  the card                         the card running submissions
+    323.46 +  0.22  the card                         the card between submissions
+    323.68 + 10.86  the card                         the card running submissions
+    334.63 +  0.26  18376 "victory-relay"            landing: what is to be looked through
+    334.99 +  0.24  18376 "victory-relay"            landing: spread over threads
+    335.33 +  0.22  9792 "victory-land-1"            a landing's job
+    335.74 +  0.68  18376 "victory-relay"            the card's copy queue
+    337.42 +  0.28  18472 "victory-submit"           copies in the card's memory: the list
+    337.84 +  0.17  18472 "victory-submit"           ExecuteCommandLists
+    338.12 +  0.23  18472 "victory-submit"           the line: submissions joined
+    338.35 +  0.42  18472 "victory-submit"           submit: upscaling bookkeeping
+    338.78 +  1.93  18472 "victory-submit"           steps on the card: chosen
+    340.71 +  0.21  18472 "victory-submit"           steps on the card: what holds their bytes
+    341.03 +  0.37  18472 "victory-submit"           steps on the card: the list
+    341.70 +  0.44  18472 "victory-submit"           submit: gathering what to ask about
+    342.48 +  0.62  18472 "victory-submit"           submit: refreshes ahead of writes
+    343.45 +  1.38  8236 "dstorage 2"                streaming: a request
+    344.83 +  0.21  8236 "dstorage 2"                streaming: a request
+    345.08 +  0.19  8236 "dstorage 2"                streaming: a request
+    345.27 +  0.29  8236 "dstorage 2"                streaming: a request
+    345.57 +  0.24  8236 "dstorage 2"                streaming: a request
+    345.81 +  0.25  8236 "dstorage 2"                streaming: a request
+    346.13 +  0.44  8236 "dstorage 2"                streaming: a request
+    346.58 +  0.74  8236 "dstorage 2"                streaming: a request
+    347.32 + 11.21  8236 "dstorage 2"                streaming: a request
+    359.08 +  0.26  17120 "victory-wide-0"           a copy's refresh
+    360.27 +  0.26  17120 "victory-wide-0"           a copy's refresh
+    360.63 +  0.23  17120 "victory-wide-0"           a copy's refresh
+    361.35 +  1.00  14552 "dstorage 0"               streaming: a request
+    362.77 +  2.50  8236 "dstorage 2"                streaming: a request
+    365.39 +  0.40  18472 "victory-submit"           woken, not running yet
+    366.09 +  0.56  18472 "victory-submit"           submit: the lists' steps
+    367.09 +  0.29  18472 "victory-submit"           submit: the lists' steps
+    367.46 +  0.48  18472 "victory-submit"           submit: the lists' steps
+    367.95 +  0.23  18472 "victory-submit"           work spread over threads
+    369.25 +  0.68  18472 "victory-submit"           copies in the card's memory: the list
+    369.93 +  0.31  18472 "victory-submit"           submit: copies in the card's memory
+    370.27 +  1.04  18472 "victory-submit"           ExecuteCommandLists
+    371.77 +  0.20  14332 "victory-watch-pipe"       outside our spans
+    372.37 +  0.35  1376 "victory-wide-1"            a scoped job for another thread
+    372.74 +  0.65  18472 "victory-submit"           submit: the lists' steps
+    373.49 +  0.45  728 "victory-under-3"            outside our spans
+    374.23 +  2.50  18472 "victory-submit"           copies in the card's memory: the list
+    376.73 +  0.73  18472 "victory-submit"           submit: copies in the card's memory
+    377.47 +  0.32  18472 "victory-submit"           ExecuteCommandLists
+    377.86 +  0.28  18472 "victory-submit"           outside our spans
+    378.25 +  0.83  14332 "victory-watch-pipe"       kernel: GetWriteWatch
+    379.08 +  0.29  14332 "victory-watch-pipe"       kernel: GetWriteWatch
+    379.39 +  0.16  14332 "victory-watch-pipe"       kernel: GetWriteWatch
+    379.73 +  0.21  17120 "victory-wide-0"           woken, not running yet
+    380.03 +  1.86  18472 "victory-submit"           woken, not running yet
+    382.00 +  0.83  18472 "victory-submit"           submit: the lists' steps
+    382.85 +  0.20  2960 "victory-under-4"           woken, not running yet
+    383.14 +  0.23  18472 "victory-submit"           copies in the card's memory: the list
+    383.47 +  0.30  18472 "victory-submit"           ExecuteCommandLists
+    383.93 +  0.29  18472 "victory-submit"           a copy's refresh
+    384.36 +  0.28  18472 "victory-submit"           copies in the card's memory: the list
+    384.81 +  0.20  18472 "victory-submit"           outside our spans
+    385.14 +  0.19  14332 "victory-watch-pipe"       woken, not running yet
+    385.83 +  0.28  18472 "victory-submit"           refreshes of copies
+    386.37 +  0.41  17120 "victory-wide-0"           a copy's refresh
+    386.79 +  1.28  18472 "victory-submit"           woken, not running yet
+    388.08 +  0.64  18472 "victory-submit"           submit: the lists' steps
+    388.75 +  0.73  18472 "victory-submit"           submit: the lists' steps
+    389.81 +  7.18  18472 "victory-submit"           woken, not running yet
+    397.00 +  0.32  18472 "victory-submit"           copies in the card's memory: the list
+    397.32 +  0.39  18472 "victory-submit"           submit: copies in the card's memory
+    397.72 +  0.22  18472 "victory-submit"           ExecuteCommandLists
+    398.29 +  0.17  3136 "victory-wide-3"            a copy's refresh
+    398.47 +  0.17  18472 "victory-submit"           submit: the lists' steps
+    398.78 +  0.20  18472 "victory-submit"           copies in the card's memory: the list
+    399.17 +  0.82  14332 "victory-watch-pipe"       woken, not running yet
+    400.02 +  0.32  18472 "victory-submit"           woken, not running yet
+    400.48 +  0.19  17120 "victory-wide-0"           work spread over threads
+    400.69 +  0.71  18472 "victory-submit"           woken, not running yet
+    401.62 +  0.23  18472 "victory-submit"           copies in the card's memory: the list
+    402.65 +  0.24  18472 "victory-submit"           submit: the lists' steps
+    402.94 +  0.19  18472 "victory-submit"           submit: the lists' steps
+    403.20 +  0.18  18472 "victory-submit"           copies in the card's memory: the list
+    403.64 +  1.70  14332 "victory-watch-pipe"       woken, not running yet
+    405.47 +  0.17  18472 "victory-submit"           woken, not running yet
+    405.81 +  0.21  18472 "victory-submit"           copies in the card's memory: the list
+    406.16 +  0.39  18472 "victory-submit"           outside our spans
+    406.88 +  0.27  5956 "victory-ask-reset"         kernel: GetWriteWatch
+    408.56 +  0.21  3136 "victory-wide-3"            a copy's refresh
+    409.00 +  0.18  3136 "victory-wide-3"            a copy's refresh
+    410.03 +  0.15  18472 "victory-submit"           submit: the lists' steps
+    410.33 +  0.57  18472 "victory-submit"           submit: the lists' steps
+    410.99 +  0.23  18472 "victory-submit"           copies in the card's memory: the list
+    411.35 +  0.21  18472 "victory-submit"           ExecuteCommandLists
+    411.79 +  0.18  14332 "victory-watch-pipe"       woken, not running yet
+    412.44 +  0.90  18472 "victory-submit"           submit: the lists' steps
+    413.36 +  0.20  18472 "victory-submit"           copies in the card's memory: the list
+    413.66 +  0.17  18472 "victory-submit"           ExecuteCommandLists
+    413.94 +  0.92  18472 "victory-submit"           the line: a present
+    414.90 +  0.27  19364 "victory-heap-sync"        woken, not running yet
+    415.19 +  0.17  18472 "victory-submit"           woken, not running yet
+    415.38 +  0.17  18472 "victory-submit"           ExecuteCommandLists
+    415.63 +  0.24  18472 "victory-submit"           outside our spans
+    415.91 +  0.55  18472 "victory-submit"           submit: upscaling bookkeeping
+    416.46 +  0.30  14332 "victory-watch-pipe"       woken, not running yet
+    416.90 +  0.20  14332 "victory-watch-pipe"       outside our spans
+    417.65 +  0.42  18472 "victory-submit"           woken, not running yet
+    418.08 +  0.25  18472 "victory-submit"           submit: asking the write watch
+    418.32 +  0.18  18472 "victory-submit"           submit: title bytes under flights' writes
+    419.04 +  0.44  15168 "victory-wide-2"           a scoped job for another thread
+    419.52 +  0.36  17120 "victory-wide-0"           a texture's refresh
+    419.88 +  0.23  17120 "victory-wide-0"           a texture's refresh
+    420.11 +  0.46  17120 "victory-wide-0"           a texture's refresh
+    420.57 +  0.29  17120 "victory-wide-0"           a texture's refresh
+    421.76 +  0.20  15168 "victory-wide-2"           a copy's refresh
+    421.96 +  0.24  15168 "victory-wide-2"           work spread over threads
+    422.60 +  0.18  1376 "victory-wide-1"            a copy's refresh
+    422.80 +  0.38  1376 "victory-wide-1"            a copy's refresh
+    423.39 +  0.55  1376 "victory-wide-1"            work spread over threads
+    425.24 +  0.33  15168 "victory-wide-2"           work spread over threads
+    425.84 +  0.18  3136 "victory-wide-3"            a copy's refresh
+    426.02 +  0.27  3136 "victory-wide-3"            work spread over threads
+    426.49 +  0.30  2568 "dstorage 1"                streaming: a request
+    426.79 +  0.24  2568 "dstorage 1"                streaming: a request
+    427.03 +  0.21  2568 "dstorage 1"                streaming: a request
+    427.24 +  0.17  2568 "dstorage 1"                streaming: a request
+    427.41 +  0.24  2568 "dstorage 1"                streaming: a request
+    427.66 +  0.57  2568 "dstorage 1"                streaming: a request
+    428.24 +  0.31  2568 "dstorage 1"                streaming: a request
+    428.55 +  0.39  2568 "dstorage 1"                streaming: a request
+    428.95 +  0.16  2568 "dstorage 1"                streaming: a request
+    429.11 +  0.27  2568 "dstorage 1"                streaming: a request
+    429.38 +  0.23  2568 "dstorage 1"                streaming: a request
+    429.62 +  0.50  2568 "dstorage 1"                streaming: a request
+    430.12 +  0.56  2568 "dstorage 1"                streaming: a request
+    430.68 +  1.43  2568 "dstorage 1"                streaming: a request
+    432.14 + 13.10  14552 "dstorage 0"               streaming: a request
+    445.25 + 19.80  14552 "dstorage 0"               streaming: a request
+    465.05 +  1.60  14552 "dstorage 0"               streaming: a request
+    466.66 +  0.79  14552 "dstorage 0"               streaming: a request
+    467.45 +  0.28  14552 "dstorage 0"               streaming: a request
+    467.73 +  0.18  14552 "dstorage 0"               streaming: a request
+    467.91 +  0.17  14552 "dstorage 0"               streaming: a request
+    468.07 +  1.41  14552 "dstorage 0"               streaming: a request
+    469.49 +  0.42  14552 "dstorage 0"               streaming: a request
+    469.91 +  0.34  14552 "dstorage 0"               streaming: a request
+    470.26 +  0.20  14552 "dstorage 0"               streaming: a request
+    470.46 +  0.22  14552 "dstorage 0"               streaming: a request
+    470.68 +  0.18  14552 "dstorage 0"               streaming: a request
+    470.86 +  0.22  14552 "dstorage 0"               streaming: a request
+    471.08 +  0.19  14552 "dstorage 0"               streaming: a request
+    471.27 +  0.44  14552 "dstorage 0"               streaming: a request
+    471.76 +  0.26  14552 "dstorage 0"               streaming: a request
+    472.01 +  0.18  14552 "dstorage 0"               streaming: a request
+    472.20 +  0.48  14552 "dstorage 0"               streaming: a request
+    472.84 +  0.23  14552 "dstorage 0"               streaming: a request
+    473.11 +  0.54  14552 "dstorage 0"               streaming: a request
+    473.71 + 24.26  14552 "dstorage 0"               streaming: a request
+    498.08 +  4.72  14552 "dstorage 0"               streaming: a request
+    502.80 +  0.62  14552 "dstorage 0"               streaming: a request
+    503.43 +  0.35  14552 "dstorage 0"               streaming: a request
+    503.78 +  0.38  14552 "dstorage 0"               streaming: a request
+    504.16 +  0.27  14552 "dstorage 0"               streaming: a request
+    504.44 +  0.29  14552 "dstorage 0"               streaming: a request
+    504.73 +  1.24  14552 "dstorage 0"               streaming: a request
+    506.08 +  0.27  14552 "dstorage 0"               streaming: a request
+    507.05 +  0.30  1376 "victory-wide-1"            a copy's refresh
+    507.41 +  0.18  18472 "victory-submit"           a copy's refresh
+    508.97 +  0.18  3136 "victory-wide-3"            a copy's refresh
+    509.35 +  0.24  3136 "victory-wide-3"            work spread over threads
+    510.58 +  0.56  18472 "victory-submit"           work spread over threads
+    512.59 +  0.28  18472 "victory-submit"           submit: the lists' steps
+    512.87 +  0.28  18472 "victory-submit"           work spread over threads
+    513.86 +  0.28  18472 "victory-submit"           submit: the lists' steps
+    514.38 +  0.30  18472 "victory-submit"           copies in the card's memory: the list
+    514.88 +  0.23  the card                         sent, the card not started yet
+    515.11 + 24.03  the card                         the card running submissions
+    539.18 +  0.51  the card                         the card running submissions
+    539.69 +  0.30  the card                         the card between submissions
+    539.99 +  9.28  the card                         the card running submissions
+    549.30 +  0.55  the card                         the card running submissions
+    549.89 +  0.83  the card                         the card running submissions
+    550.82 +  0.35  the card                         the card between submissions
+    551.16 + 10.97  the card                         the card running submissions
+    562.22 +  0.19  the card                         the card running submissions
+    562.42 +  1.26  the card                         the card running submissions
+    563.70 +  0.16  the card                         the card running submissions
+    563.89 +  5.23  the card                         the card running submissions
+    569.15 +  3.90  the card                         the card running submissions
+    573.16 +  2.10  the card                         the card running submissions
+    575.28 +  2.04  the card                         the card running submissions
+    577.32 +  0.41  the card                         the card between submissions
+    577.73 +  2.21  the card                         the card running submissions
+    579.93 +  1.10  the card                         the card was done, the wait not over yet
+    581.15 +  0.19  11596 "victory-land-2"           woken, not running yet
+    582.79 +  0.76  18472 "victory-submit"           submit: title bytes under flights' writes
+    583.61 +  0.21  18472 "victory-submit"           refreshes of copies
+    584.01 +  0.17  1376 "victory-wide-1"            kernel: VirtualProtect
+    584.22 +  0.21  1376 "victory-wide-1"            a copy's refresh
+    584.43 +  1.10  1376 "victory-wide-1"            work spread over threads
+    585.55 +  0.78  1376 "victory-wide-1"            work spread over threads
+    586.45 +  0.35  18472 "victory-submit"           woken, not running yet
+    586.82 +  0.98  18472 "victory-submit"           submit: the lists' steps
+    587.83 +  5.43  18472 "victory-submit"           submit: the lists' steps
+    593.33 +  0.16  18472 "victory-submit"           copies in the card's memory: what changed
+    593.52 +  1.40  18472 "victory-submit"           copies in the card's memory: what changed
+    594.92 +  0.15  18472 "victory-submit"           copies in the card's memory: taken
+    595.09 +  0.28  2960 "victory-under-4"           a landing's job
+    595.82 +  1.86  18472 "victory-submit"           copies in the card's memory: the list
+    597.68 +  0.44  18472 "victory-submit"           submit: copies in the card's memory
+    598.13 +  0.63  18472 "victory-submit"           ExecuteCommandLists
+    598.88 +  0.24  18472 "victory-submit"           the line: submissions joined
+    599.24 +  3.52  14332 "victory-watch-pipe"       woken, not running yet
+    602.87 +  0.19  14332 "victory-watch-pipe"       kernel: GetWriteWatch
+    603.36 +  1.55  18472 "victory-submit"           woken, not running yet
+    605.16 +  0.73  1376 "victory-wide-1"            a scoped job for another thread
+    605.89 +  0.73  18472 "victory-submit"           woken, not running yet
+    607.29 +  0.69  18472 "victory-submit"           copies in the card's memory: the list
+    608.24 +  0.32  14332 "victory-watch-pipe"       woken, not running yet
+    608.70 +  0.15  1376 "victory-wide-1"            a copy's refresh
+    608.86 +  0.20  1376 "victory-wide-1"            work spread over threads
+    609.27 +  0.41  18472 "victory-submit"           submit: refreshes ahead of writes
+    609.82 +  0.22  18472 "victory-submit"           landing: spread over threads
+    610.05 +  0.26  18472 "victory-submit"           copies in the card's memory: the list
+    610.86 +  0.25  18472 "victory-submit"           submit: title bytes under flights' writes
+    611.27 +  0.21  3136 "victory-wide-3"            a copy's refresh
+    611.48 +  0.58  18472 "victory-submit"           woken, not running yet
+    612.08 +  0.32  18472 "victory-submit"           submit: the lists' steps
+    612.43 +  0.25  18472 "victory-submit"           submit: the lists' steps
+    612.83 +  0.23  18472 "victory-submit"           copies in the card's memory: the list
+    613.29 +  7.53  14332 "victory-watch-pipe"       woken, not running yet
+    620.87 +  0.69  18472 "victory-submit"           woken, not running yet
+    621.60 +  0.18  11668 "victory-under-2"          woken, not running yet
+    622.61 +  0.17  18472 "victory-submit"           copies in the card's memory: the list
+    622.91 +  0.32  18472 "victory-submit"           outside our spans
+    623.35 +  1.43  14332 "victory-watch-pipe"       woken, not running yet
+    625.02 +  0.76  18472 "victory-submit"           woken, not running yet
+    626.23 +  0.40  18472 "victory-submit"           submit: refreshes ahead of writes
+    627.31 +  0.84  15168 "victory-wide-2"           woken, not running yet
+    628.48 +  1.36  3136 "victory-wide-3"            woken, not running yet
+    630.32 +  1.52  18472 "victory-submit"           work spread over threads
+    631.84 +  0.16  18472 "victory-submit"           submit: the lists' steps
+    632.14 +  0.41  18472 "victory-submit"           submit: the lists' steps
+    632.60 +  0.28  13172 "victory-under-5"          a landing's job
+    632.91 +  0.20  18472 "victory-submit"           copies in the card's memory: the list
+    633.25 +  0.25  18472 "victory-submit"           ExecuteCommandLists
+    634.11 +  0.98  18472 "victory-submit"           submit: the lists' steps
+    635.12 +  0.22  18472 "victory-submit"           copies in the card's memory: the list
+    635.43 +  0.18  18472 "victory-submit"           ExecuteCommandLists
+    635.72 +  5.48  18472 "victory-submit"           the line: a present
+    641.31 +  0.20  18472 "victory-submit"           ExecuteCommandLists
+
+the card, per frame: 64.98 ms running 17.5 submissions, 41.95 ms idle between them; of the idle time, by what the chain to the next submission was
+     6.15 ms  submit: copies in the card's memory
+     5.94 ms  woken, not running yet
+     5.38 ms  a copy's refresh
+     3.87 ms  a landing's job
+     3.68 ms  landing: spread over threads
+     1.64 ms  a texture's refresh
+     1.59 ms  submit: the lists' steps
+     1.30 ms  copies in the card's memory: the list
+     1.26 ms  work spread over threads
+     1.05 ms  submit: the sweep
+     0.96 ms  outside our spans on 732 (victory-image-b99f876b74d4a77f+0x2215ea1)
+     0.89 ms  outside our spans on 16228 "victory-views-1"
+     0.85 ms  a fault looked at
+     0.77 ms  streaming: a request
+     0.53 ms  ExecuteCommandLists
+     0.39 ms  a scoped job for another thread
+     0.37 ms  submit: refreshes ahead of writes
+     0.27 ms  copies in the card's memory: what changed
+     0.24 ms  kernel: VirtualProtect
+     0.24 ms  kernel: GetWriteWatch
+     0.18 ms  the heaps' records, for a submission
+     0.18 ms  submit: gathering what to ask about
+     0.17 ms  landing: what is to be looked through
+     0.15 ms  outside our spans on 14332 "victory-watch-pipe"
+     0.07 ms  refreshes of copies
+     0.07 ms  copies in the card's memory: taken
+     0.05 ms  landing: read-backs, telling the title
+     0.03 ms  submit: waiting for the heaps' records
+     0.02 ms  the title's CopyPageMappings
+     0.02 ms  kernel: VirtualQuery
+of the card's running, the submissions of the title's compute queues: 5.89 ms in 8.3 (what a host queue of their own could run beside the rest, at most)
+
+threads, per frame: running, waiting in what is wrapped, outermost spans of ours
+    75.2 ran   37.5 waited  9008 (victory-image-b99f876b74d4a77f+0x2215ea1) VirtualFree 0.3
+    51.7 ran   41.2 waited  18472 "victory-submit"               the line: submissions joined 94.7, submit: waiting for the heaps' records 5.2, the line: a present 2.4, the line: a submission 1.9, submit: copies in the card's memory 0.1
+    47.4 ran    0.0 waited  7400 "victory-sample"                
+    44.1 ran    0.0 waited  7452 "D3D Background Thread 3"       
+    43.8 ran   11.7 waited  192 "victory-pipelines-3"            
+    39.5 ran    0.0 waited  10020 "D3D Background Thread 2"      
+    39.3 ran   13.6 waited  14404 "victory-pipelines-2"          
+    39.2 ran   65.7 waited  8408 "victory-list-4"                list calls 36.9, translate list chunk 21.4, a long list call 0.0
+    37.6 ran   63.0 waited  11544 "victory-list-6"               list calls 37.4, translate list chunk 22.0, a long list call 0.0
+    37.4 ran    0.0 waited  9032 "D3D Background Thread 1"       
+    36.7 ran   63.0 waited  7356 "victory-list-2"                list calls 34.9, translate list chunk 25.1, a long list call 0.0
+    34.6 ran   61.9 waited  16288 "victory-list-7"               list calls 34.9, translate list chunk 25.3, a long list call 0.0
+    34.4 ran   63.3 waited  3928 "victory-list-1"                translate list chunk 32.4, list calls 27.5, a long list call 0.0
+    34.2 ran   63.3 waited  19096 "victory-list-0"               translate list chunk 34.9, list calls 25.3, a long list call 0.0
+    33.4 ran    0.0 waited  16680 "D3D Background Thread 0"      
+    32.4 ran   69.6 waited  8344 "victory-list-3"                translate list chunk 35.0, list calls 24.2, a long list call 0.0
+    31.7 ran   70.9 waited  18496 "victory-list-5"               translate list chunk 34.8, list calls 27.0, a long list call 0.0
+    30.2 ran   79.2 waited  2160 (victory-image-b99f876b74d4a77f+0x2215ea1) the title's CopyPageMappings 1.5, the title's DirectStorage Submit 0.0
+    24.5 ran   19.7 waited  8236 "dstorage 2"                    streaming: a request 90.2
+    24.0 ran   19.4 waited  2568 "dstorage 1"                    streaming: a request 89.9
+    23.6 ran   20.1 waited  14552 "dstorage 0"                   streaming: a request 90.1
+    18.6 ran   82.7 waited  18376 "victory-relay"                landing: read-backs, telling the title 11.5, landing: copies in the card's memory 6.6, landing: what is to be looked through 6.5, landing: the rest 0.5, landing: ranges done with 0.2
+    18.5 ran   76.2 waited  17688 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.4, the title's XMemMapPhysicalPages 0.4
+    17.1 ran   77.9 waited  19212 (victory-image-b99f876b74d4a77f+0x2215ea1) the title's XMemMapPhysicalPages 0.7, a fault looked at 0.4
+    16.9 ran   78.2 waited  8128 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.7, the title's XMemMapPhysicalPages 0.2
+    16.0 ran   92.0 waited  1376 "victory-wide-1"                a scoped job for another thread 19.9
+    15.7 ran   79.5 waited  2444 (victory-image-b99f876b74d4a77f+0x2215ea1) the title's XMemMapPhysicalPages 1.1, a fault looked at 0.4
+    15.3 ran   92.9 waited  17120 "victory-wide-0"               a scoped job for another thread 19.9
+    15.2 ran   84.6 waited  16480 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.0
+    14.5 ran   80.3 waited  16972 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.6, the title's XMemMapPhysicalPages 0.2
+    14.2 ran   91.4 waited  732 (victory-image-b99f876b74d4a77f+0x2215ea1) the title's XMemMapPhysicalPages 5.8, the title's CopyPageMappings 1.1, a fault looked at 1.1
+    13.8 ran   85.5 waited  18604 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.0
+    13.7 ran   85.0 waited  2476 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.0
+    13.4 ran   81.5 waited  13168 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.4, the title's XMemMapPhysicalPages 0.1
+    12.8 ran   95.3 waited  3136 "victory-wide-3"                a scoped job for another thread 19.2
+    12.7 ran   82.1 waited  2028 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.0
+    12.1 ran   95.6 waited  15168 "victory-wide-2"               a scoped job for another thread 19.1
+    12.1 ran   82.3 waited  15064 (victory-image-b99f876b74d4a77f+0x2215ea1) the title's XMemMapPhysicalPages 1.3, a fault looked at 0.3
+    11.4 ran   95.2 waited  7124 "victory XMA decoder"           
+    10.3 ran    0.2 waited  4256 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.2
+     9.7 ran   91.1 waited  16688 "victory-late-wait"            helper: landed lists reset and given back 11.5, helper: looking at what queues hold 0.0
+     8.7 ran   85.2 waited  12172 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.3
+     8.2 ran   85.4 waited  16180 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.4
+     8.2 ran   85.1 waited  9860 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.6, the title's XMemMapPhysicalPages 0.2
+     7.9 ran   85.9 waited  4872 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.3
+     7.7 ran   93.3 waited  3836 "victory-aside"                 beside: the heap's views 24.2, VirtualQuery 0.0
+     7.6 ran   98.7 waited  19364 "victory-heap-sync"            the heaps' records, for a submission 26.0, the heaps' records, early 7.5, landing: spread over threads 0.0
+     7.3 ran   86.2 waited  6260 (victory-image-b99f876b74d4a77f+0x2215ea1) the title's XMemMapPhysicalPages 0.5, a fault looked at 0.4
+     6.1 ran   93.1 waited  11560 (victory-image-b99f876b74d4a77f+0x2215ea1) 
+     5.8 ran    0.0 waited  6152 "victory-timeline"              
+     5.5 ran   88.0 waited  17804 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.2
+     4.8 ran   84.9 waited  8704 "victory-bury"                  
+     4.4 ran  101.7 waited  19292 "victory-views-3"              a landing's job 20.0
+     3.9 ran   81.0 waited  13692 (victory-image-b99f876b74d4a77f+0x2215ea1) a fault looked at 0.0
+     3.8 ran  103.4 waited  1192 "victory-records-5"             a landing's job 9.5
+     3.6 ran  102.8 waited  2780 "victory-records-3"             a landing's job 14.4
+     3.5 ran  102.9 waited  18612 "victory-records-4"            a landing's job 14.3
+     3.3 ran   80.4 waited  3412 "victory-resident-ahead"        
+     3.2 ran   97.8 waited  14332 "victory-watch-pipe"           GetWriteWatch 1.1
+     3.2 ran   98.1 waited  5956 "victory-ask-reset"             GetWriteWatch 2.1
+
+spans and kernel calls, all threads, per frame (a span counts what lies in it)
+    468.77 ms in    436.0, longest  45.34  translate list chunk
+    287.54 ms in    535.3, longest  44.44  a long list call
+    270.13 ms in    316.8, longest  43.66  streaming: a request
+    131.80 ms in    494.3, longest  24.85  a landing's job
+     94.75 ms in     14.7, longest  48.69  the line: submissions joined
+     78.41 ms in    140.3, longest  25.24  a scoped job for another thread
+     75.44 ms in    517.5, longest   8.12  a copy's refresh
+     60.28 ms in     36.3, longest  33.84  landing: spread over threads
+     40.71 ms in      1.0, longest  95.66  the title's Present
+     40.65 ms in      1.0, longest  95.59  a present waits for the one before it to be sent
+     33.59 ms in     59.5, longest  25.25  work spread over threads
+     25.95 ms in      7.3, longest  29.48  the heaps' records, for a submission
+     25.11 ms in     16.7, longest  26.76  submit: refreshes ahead of writes
+     24.17 ms in      1.0, longest  38.03  beside: the heap's views
+     23.49 ms in     21.3, longest  26.09  refreshes of copies
+     19.69 ms in     16.8, longest  29.35  submit: copies in the card's memory
+     17.47 ms in    411.2, longest   7.16  resetting a host list
+     15.36 ms in     58.2, longest   5.80  a texture's refresh
+     13.58 ms in     17.2, longest   6.44  submit: the lists' steps
+     12.92 ms in    150.5, longest  27.46  closing a host list
+     12.76 ms in    204.3, longest   7.17  the title's list Reset
+     12.44 ms in    137.7, longest  27.46  the title's Close
+     11.53 ms in      1.2, longest  37.34  submit: waiting for the heaps' records
+     11.49 ms in     11.0, longest  24.52  landing: read-backs, telling the title
+     11.48 ms in     11.5, longest  10.58  helper: landed lists reset and given back
+     10.92 ms in    242.2, longest   5.16  the title's XMemMapPhysicalPages
+     10.71 ms in      1.0, longest  12.20  the heap pass: textures
+      9.52 ms in     16.7, longest   8.26  submit: asking the write watch
+      8.64 ms in    540.8, longest   4.56  a fault looked at
+      7.95 ms in      0.7, longest  47.64  submit: the sweep
+      7.46 ms in     13.2, longest  25.09  the heaps' records, early
+      7.37 ms in      0.2, longest  44.25  wait for demanded pipeline
+      7.12 ms in      0.8, longest  27.39  a list waits for the heap's views
+      6.89 ms in      0.2, longest  41.36  waiting for landings: everything (a present, the sweep)
+      6.58 ms in     11.2, longest   3.96  landing: copies in the card's memory
+      6.52 ms in     11.2, longest   4.10  landing: what is to be looked through
+      5.21 ms in     14.2, longest   2.52  copies in the card's memory: the list
+      4.93 ms in     17.8, longest   7.46  submit: sending
+      4.75 ms in     17.8, longest   7.45  ExecuteCommandLists
+      4.09 ms in     11.2, longest   3.43  landing: merging captured pieces
+      4.03 ms in     11.2, longest   7.42  copies in the card's memory: taken
+      3.41 ms in     14.0, longest   8.22  submit: steps given to the card
+      3.36 ms in     42.2, longest   0.83  GetWriteWatch
+      2.62 ms in      4.0, longest   3.40  the title's CopyPageMappings
+      2.52 ms in     14.0, longest   4.52  submit: title bytes under flights' writes
+      2.41 ms in      1.0, longest   5.88  the line: a present
+      2.23 ms in      1.8, longest   7.11  steps on the card: chosen
+      1.93 ms in      2.0, longest   2.84  the line: a submission
+      1.46 ms in     25.2, longest   0.94  VirtualProtect
+      1.36 ms in     17.3, longest   0.76  submit: upscaling bookkeeping
+      1.16 ms in      1.0, longest   2.21  landing: fetching pieces
+      0.70 ms in     17.7, longest   1.05  submit: gathering what to ask about
+      0.70 ms in      1.0, longest   0.95  landing: merging fetched pieces
+      0.64 ms in      8.2, longest   1.59  copies in the card's memory: what changed
+      0.61 ms in      0.8, longest   1.39  the host's Present call
+      0.55 ms in      8.7, longest   0.42  VirtualFree
+      0.54 ms in     17.5, longest   0.43  submit: noting what is in the air
+      0.50 ms in     10.5, longest   1.28  landing: the rest
+      0.43 ms in      1.8, longest   0.53  steps on the card: the list
+      0.37 ms in      1.0, longest   1.57  the title's frame wait
+      0.35 ms in      0.8, longest   1.35  the host's Present
+      0.24 ms in      0.8, longest   0.85  the frame meter
+      0.21 ms in      7.2, longest   0.25  submit: waiting for flights it reads from
+      0.21 ms in      1.8, longest   0.40  steps on the card: what holds their bytes
+      0.17 ms in      9.0, longest   0.06  landing: ranges done with
+      0.16 ms in      0.8, longest   0.91  the heap pass: begun, or done here
+      0.14 ms in      1.8, longest   0.23  steps on the card: the slots
+      0.14 ms in      3.7, longest   0.12  VirtualAlloc
+      0.10 ms in      2.3, longest   0.09  submit: the last refreshes
+      0.08 ms in      2.7, longest   0.06  VirtualQuery
+      0.08 ms in      8.5, longest   0.02  the title's ExecuteCommandLists
+      0.02 ms in      0.5, longest   0.04  the title's queue Signal
+      0.02 ms in      1.8, longest   0.02  the title's DirectStorage Submit
+      0.00 ms in      0.2, longest   0.01  a step of ours
+
+waits of 50 us or more, per frame: who, what and where, who ended them
+   106.20 ms in     0.5, longest 250.71  17684 "victory-stall" | WaitForSingleObject at  | ended by nobody seen
+   106.06 ms in     8.3, longest  50.84  15928 "panel keys" | WaitForSingleObject at host::panel::watch_f3::closure$0::closure$0 | ended by nobody seen
+   105.30 ms in     8.3, longest  50.86  17756 "settings menu keys" | WaitForSingleObject at host::menu::watch_keys::closure$0::closure$0 | ended by nobody seen
+   105.19 ms in    12.7, longest  72.77  2960 "victory-under-4" | WaitOnAddress at  | ended by 18472 "victory-submit"
+   104.90 ms in    13.2, longest  58.19  11668 "victory-under-2" | WaitOnAddress at  | ended by 18472 "victory-submit"
+   104.89 ms in    12.0, longest  72.80  13172 "victory-under-5" | WaitOnAddress at  | ended by 18472 "victory-submit"
+   104.89 ms in    12.7, longest  74.33  728 "victory-under-3" | WaitOnAddress at  | ended by 18472 "victory-submit"
+   104.78 ms in     4.7, longest  65.74  11256 (victory-image-b99f876b74d4a77f+0x2215ea1) | Sleep at victory-image-b99f876b74d4a77f+0x3da3da9 < victory-image-b99f876b74d4a77f+0x2215eca | ended by nobody seen
+   104.69 ms in    13.3, longest  58.20  16516 "victory-under-1" | WaitOnAddress at  | ended by 18472 "victory-submit"
+   104.36 ms in     4.0, longest  68.42  2728 "victory-ahead" | WaitForSingleObject at  | ended by nobody seen
+   104.30 ms in    10.7, longest  10.09  7396 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x43adeda < victory-image-b99f876b74d4a77f+0x43add8d < victory-image-b99f876b74d4a77f+0x2215eca | ended by nobody seen
+   103.45 ms in     0.3, longest 450.68  18788 (victory-image-cb71456919aada87+0x23e11) | SleepConditionVariableCS at victory-image-cb71456919aada87+0x237d8 < victory-image-cb71456919aada87+0xa505 < victory-image-cb71456919aada87+0x9cac | ended by 11892 (victory-image-b99f876b74d4a77f+0x2215ea1)
+   102.54 ms in     1.2, longest 159.26  10656 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x22511f < victory-image-b99f876b74d4a77f+0x25782e2 < victory-image-b99f876b74d4a77f+0x2578607 | ended by 11040 (victory-image-b99f876b74d4a77f+0x2215ea1)
+   101.55 ms in     0.5, longest 253.30  2408 "victory-compile-memory" | WaitForSingleObject at  | ended by nobody seen
+   100.68 ms in     1.3, longest 255.66  18152 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x22511f < victory-image-b99f876b74d4a77f+0x25782e2 < victory-image-b99f876b74d4a77f+0x2578607 | ended by 11040 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    99.99 ms in     7.0, longest 108.63  11596 "victory-land-2" | WaitOnAddress at  | ended by 18376 "victory-relay"
+    99.93 ms in     6.8, longest 108.61  9792 "victory-land-1" | WaitOnAddress at  | ended by 18376 "victory-relay"
+    98.62 ms in     9.2, longest  47.38  16632 (std::sys::thread::windows::impl$0::new::thread_start) | WaitForSingleObject at hle::modules::gameinput::impl$10::start::closure$0 | ended by nobody seen
+    98.21 ms in     1.7, longest 152.38  252 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x22511f < victory-image-b99f876b74d4a77f+0x25782e2 < victory-image-b99f876b74d4a77f+0x2578607 | ended by 11040 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    97.68 ms in    18.3, longest  47.58  14332 "victory-watch-pipe" | WaitOnAddress at  | ended by 18472 "victory-submit"
+    96.34 ms in     9.8, longest 121.38  256 "victory-records-2" | WaitOnAddress at  | ended by 19364 "victory-heap-sync"
+    96.10 ms in    10.5, longest 121.37  1192 "victory-records-5" | WaitOnAddress at  | ended by 19364 "victory-heap-sync"
+    93.60 ms in     9.8, longest 121.37  14620 "victory-records-1" | WaitOnAddress at  | ended by 19364 "victory-heap-sync"
+    93.06 ms in     1.3, longest 172.46  11560 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x22511f < victory-image-b99f876b74d4a77f+0x25782e2 < victory-image-b99f876b74d4a77f+0x2578607 | ended by 11040 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    91.24 ms in    10.3, longest 121.35  18612 "victory-records-4" | WaitOnAddress at  | ended by 19364 "victory-heap-sync"
+    91.12 ms in    10.7, longest 121.39  2780 "victory-records-3" | WaitOnAddress at  | ended by 19364 "victory-heap-sync"
+    88.39 ms in     1.0, longest 144.30  732 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221957f < victory-image-b99f876b74d4a77f+0x25933da < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    87.88 ms in     1.2, longest 159.62  16228 "victory-views-1" | WaitOnAddress at  | ended by 3836 "victory-aside"
+    87.81 ms in     1.2, longest 158.77  18096 "victory-views-2" | WaitOnAddress at  | ended by 3836 "victory-aside"
+    86.10 ms in    51.3, longest  48.51  17120 "victory-wide-0" | WaitOnAddress at shadow::workers::closure$1::closure$0 | ended by 18472 "victory-submit"
+    86.06 ms in    50.7, longest  48.92  1376 "victory-wide-1" | WaitOnAddress at shadow::workers::closure$1::closure$0 | ended by 18472 "victory-submit"
+    85.98 ms in     1.2, longest 157.04  19292 "victory-views-3" | WaitOnAddress at  | ended by 3836 "victory-aside"
+    85.09 ms in    47.3, longest  48.91  15168 "victory-wide-2" | WaitOnAddress at shadow::workers::closure$1::closure$0 | ended by 18472 "victory-submit"
+    84.91 ms in     4.0, longest  80.77  8704 "victory-bury" | WaitOnAddress at host::bury_pool::closure$0::closure$0 | ended by 16688 "victory-late-wait"
+    84.28 ms in    48.0, longest  48.51  3136 "victory-wide-3" | WaitOnAddress at shadow::workers::closure$1::closure$0 | ended by 18472 "victory-submit"
+    83.78 ms in    54.7, longest  27.50  2208 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x22511f < victory-image-b99f876b74d4a77f+0x2a8bc5c < victory-image-b99f876b74d4a77f+0x2215eca | ended by nobody seen
+    81.54 ms in    12.5, longest  85.97  5956 "victory-ask-reset" | WaitOnAddress at askfast::queue::closure$0::closure$0 | ended by 14332 "victory-watch-pipe"
+    80.70 ms in     1.0, longest 140.70  13692 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x43c421e < victory-image-b99f876b74d4a77f+0x2215eca | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    79.11 ms in     2.7, longest 130.95  6260 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    79.03 ms in     2.7, longest 130.96  17804 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    78.18 ms in     1.0, longest 132.23  18604 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x43c421e < victory-image-b99f876b74d4a77f+0x2215eca | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    77.58 ms in     1.0, longest 131.62  2028 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x43c421e < victory-image-b99f876b74d4a77f+0x2215eca | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    77.01 ms in     1.0, longest 133.71  2476 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x43c421e < victory-image-b99f876b74d4a77f+0x2215eca | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    77.01 ms in     5.2, longest  52.68  9320 "victory-card-clock" | WaitForSingleObject at  | ended by nobody seen
+    75.93 ms in     1.0, longest 131.63  16480 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x43c421e < victory-image-b99f876b74d4a77f+0x2215eca | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    74.76 ms in     6.7, longest  16.71  18964 (victory-image-b99f876b74d4a77f+0x2215ea1) | Sleep at victory-image-b99f876b74d4a77f+0x25a595c < victory-image-b99f876b74d4a77f+0x25a5764 < victory-image-b99f876b74d4a77f+0x2215eca | ended by nobody seen
+    73.25 ms in     0.8, longest 103.55  12956 "victory-caption" | WaitForSingleObject at host::impl$61::frame::closure$42::closure$0 | ended by nobody seen
+    68.20 ms in     6.0, longest 130.71  17688 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    68.07 ms in     5.5, longest 130.87  8128 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    67.94 ms in     3.5, longest 130.88  16972 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    67.92 ms in     3.5, longest 130.87  13168 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    67.91 ms in     3.7, longest 130.88  9860 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    67.83 ms in     3.5, longest 130.88  15064 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    67.75 ms in     3.8, longest 130.87  2444 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    67.70 ms in     5.0, longest 130.76  19212 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    66.28 ms in    29.0, longest   6.41  7124 "victory XMA decoder" | WaitOnAddress at hle::modules::audio::wake_decoder::closure$0::closure$2 | ended by nobody seen
+    66.03 ms in     0.8, longest 130.71  10688 "title-main" | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x56a0d < victory-image-b99f876b74d4a77f+0x23cf735 < victory-image-b99f876b74d4a77f+0x8126a7 | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    60.66 ms in     1.7, longest 130.92  4872 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 17804 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    60.57 ms in     1.8, longest 130.98  12172 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 17804 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    60.52 ms in    13.2, longest  10.92  19364 "victory-heap-sync" | WaitOnAddress at descriptor::begin_sync_heaps::closure$0::closure$0 | ended by nobody seen
+    60.39 ms in     0.5, longest 160.75  11892 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x3a1a200 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    58.23 ms in    16.3, longest  33.45  16688 "victory-late-wait" | WaitOnAddress at  | ended by 18472 "victory-submit"
+    57.51 ms in     0.2, longest 345.06  8532 "victory-pipelines-4" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 16288 "victory-list-7"
+    55.58 ms in     0.2, longest 333.51  2352 "victory-pipelines-9" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 16288 "victory-list-7"
+    55.58 ms in     0.2, longest 333.49  10256 "victory-pipelines-8" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 16288 "victory-list-7"
+    55.50 ms in     0.2, longest 333.03  9524 "victory-pipelines-5" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 16288 "victory-list-7"
+    55.50 ms in     0.2, longest 333.01  5872 "victory-pipelines-6" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 16288 "victory-list-7"
+    55.50 ms in     0.2, longest 333.01  16380 "victory-pipelines-7" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 16288 "victory-list-7"
+    55.42 ms in     0.2, longest 332.53  3644 "victory-pipelines-0" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 16288 "victory-list-7"
+    55.26 ms in    20.0, longest   3.59  18112 (victory-image-b99f876b74d4a77f+0x2215ea1) | Sleep at victory-image-b99f876b74d4a77f+0x43ae2ad < victory-image-b99f876b74d4a77f+0x1e95177 < victory-image-b99f876b74d4a77f+0x2215eca | ended by nobody seen
+    53.59 ms in     0.2, longest 321.53  17072 "victory-pipelines-1" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 16288 "victory-list-7"
+    50.57 ms in     7.2, longest  37.48  18376 "victory-relay" | WaitForSingleObject at host::wait_host_fence | ended by the card
+    50.24 ms in     1.0, longest  50.44  11040 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x22511f < victory-image-b99f876b74d4a77f+0x2a1bc0 < victory-image-b99f876b74d4a77f+0x5b6bf7e | ended by nobody seen
+    49.11 ms in     0.5, longest 179.95  14584 (victory-image-cb71456919aada87+0x23e11) | SleepConditionVariableCS at victory-image-cb71456919aada87+0x237d8 < victory-image-cb71456919aada87+0x58a6 < victory-image-cb71456919aada87+0x23ece | ended by 11892 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    46.67 ms in     0.2, longest 279.99  3380 "uploads ahead 1" | WaitOnAddress at  | ended by nobody seen
+    45.94 ms in     0.2, longest 275.64  2968 "victory-watchdog-off" | WaitForSingleObject at victory::run::quiet_title_watchdog::closure$1 | ended by nobody seen
+    45.01 ms in     6.5, longest  46.19  8820 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x56a0d < victory-image-b99f876b74d4a77f+0x4e7f358 < victory-image-b99f876b74d4a77f+0x6259 | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    44.12 ms in     0.2, longest 264.71  12564 "uploads ahead 0" | WaitOnAddress at  | ended by nobody seen
+    43.36 ms in    27.7, longest   2.52  18112 (victory-image-b99f876b74d4a77f+0x2215ea1) | Sleep at victory-image-b99f876b74d4a77f+0x1e951bb < victory-image-b99f876b74d4a77f+0x2215eca | ended by nobody seen
+    43.00 ms in     0.3, longest 142.27  3380 "uploads ahead 1" | WaitOnAddress at  | ended by 19096 "victory-list-0"
+    42.56 ms in     0.3, longest 139.58  12564 "uploads ahead 0" | WaitOnAddress at  | ended by 19096 "victory-list-0"
+    41.59 ms in     1.3, longest 130.98  16180 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 17804 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    40.67 ms in     0.5, longest  89.06  18692 "victory-pace" | WaitForSingleObject at  | ended by nobody seen
+    40.55 ms in    10.5, longest  48.73  8820 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitOnAddress at queue::behind::Lane::wait_presents<enum2$<queue::behind::Job> > < queue::present < victory-image-b99f876b74d4a77f+0x24824c7 | ended by 18472 "victory-submit"
+    33.66 ms in    16.7, longest   7.54  9008 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 18112 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    32.49 ms in     9.3, longest  35.52  16688 "victory-late-wait" | WaitOnAddress at  | ended by 18376 "victory-relay"
+    29.98 ms in     0.3, longest 101.14  11544 "victory-list-6" | WaitOnAddress at list::thin::start::closure$2 | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    29.92 ms in     0.3, longest 100.84  19096 "victory-list-0" | WaitOnAddress at list::thin::start::closure$2 | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    29.13 ms in     6.8, longest  11.39  18964 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x5271890 < victory-image-b99f876b74d4a77f+0x43ba85 < victory-image-b99f876b74d4a77f+0x25a58d5 | ended by 9008 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    28.93 ms in    16.7, longest   9.20  7124 "victory XMA decoder" | WaitOnAddress at hle::modules::audio::wake_decoder::closure$0::closure$2 | ended by 9008 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    28.65 ms in     0.2, longest 171.90  8532 "victory-pipelines-4" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 18496 "victory-list-5"
+    28.60 ms in     0.2, longest 171.58  12528 (victory-image-cb71456919aada87+0x23e11) | SleepConditionVariableCS at victory-image-cb71456919aada87+0x237d8 < victory-image-cb71456919aada87+0xa505 < victory-image-cb71456919aada87+0x9cac | ended by 11892 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    28.39 ms in     0.2, longest 170.34  17072 "victory-pipelines-1" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 18496 "victory-list-5"
+    27.11 ms in     2.3, longest  34.22  18376 "victory-relay" | WaitOnAddress at  | ended by 18472 "victory-submit"
+    27.06 ms in     0.2, longest 162.34  10256 "victory-pipelines-8" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 18496 "victory-list-5"
+    27.04 ms in     0.2, longest 162.25  2352 "victory-pipelines-9" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 18496 "victory-list-5"
+    26.50 ms in     7.8, longest  12.18  3836 "victory-aside" | WaitOnAddress at  | ended by nobody seen
+    26.29 ms in     2.5, longest  64.96  16180 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 6260 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    26.12 ms in     2.0, longest  50.64  9320 "victory-card-clock" | WaitOnAddress at  | ended by 18472 "victory-submit"
+    25.71 ms in     0.2, longest 154.23  3644 "victory-pipelines-0" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 18496 "victory-list-5"
+    25.70 ms in     0.2, longest 154.20  16380 "victory-pipelines-7" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 18496 "victory-list-5"
+    25.70 ms in     0.2, longest 154.18  5872 "victory-pipelines-6" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 18496 "victory-list-5"
+    25.62 ms in     0.2, longest 153.74  9524 "victory-pipelines-5" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 18496 "victory-list-5"
+    25.23 ms in     0.7, longest 101.32  16288 "victory-list-7" | WaitOnAddress at list::thin::start::closure$2 | ended by 18604 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    24.96 ms in   158.7, longest   6.99  2160 (victory-image-b99f876b74d4a77f+0x2215ea1) | Sleep at victory-image-b99f876b74d4a77f+0x4fb0c27 < victory-image-b99f876b74d4a77f+0x4fb0ac4 < victory-image-b99f876b74d4a77f+0x24747af | ended by nobody seen
+    23.52 ms in     0.2, longest 141.10  11892 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x3a1a200 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 16480 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    22.66 ms in     1.7, longest 106.42  2528 "victory-log" | WaitOnAddress at  | ended by 19096 "victory-list-0"
+    21.47 ms in     0.2, longest 128.79  3836 "victory-aside" | WaitOnAddress at  | ended by 3928 "victory-list-1"
+    21.33 ms in     0.2, longest 127.97  14584 (victory-image-cb71456919aada87+0x23e11) | SleepConditionVariableCS at victory-image-cb71456919aada87+0x237d8 < victory-image-cb71456919aada87+0x58a6 < victory-image-cb71456919aada87+0x23ece | ended by 9860 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    20.44 ms in     0.3, longest  77.60  7356 "victory-list-2" | WaitOnAddress at list::thin::start::closure$2 | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    20.07 ms in     0.5, longest 101.46  18496 "victory-list-5" | WaitOnAddress at list::thin::start::closure$2 | ended by 18604 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    19.66 ms in     0.5, longest  99.06  7356 "victory-list-2" | WaitOnAddress at list::thin::start::closure$2 | ended by 18604 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    19.63 ms in     0.3, longest  75.42  16288 "victory-list-7" | WaitOnAddress at list::thin::start::closure$2 | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    18.53 ms in     0.2, longest 111.19  9524 "victory-pipelines-5" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    18.53 ms in     0.2, longest 111.19  5872 "victory-pipelines-6" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    18.53 ms in     0.2, longest 111.15  16380 "victory-pipelines-7" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    18.52 ms in     0.2, longest 111.12  3644 "victory-pipelines-0" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    18.29 ms in     0.3, longest  89.23  3412 "victory-resident-ahead" | WaitOnAddress at host::reserve::fill | ended by 11544 "victory-list-6"
+    18.04 ms in     0.7, longest 101.15  8408 "victory-list-4" | WaitOnAddress at list::thin::start::closure$2 | ended by 16480 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    17.96 ms in     0.3, longest 102.62  2352 "victory-pipelines-9" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    17.40 ms in     1.0, longest  43.55  8408 "victory-list-4" | WaitOnAddress at list::thin::start::closure$2 | ended by 18604 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    17.14 ms in     0.3, longest 101.39  3928 "victory-list-1" | WaitOnAddress at list::thin::start::closure$2 | ended by 16480 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    16.89 ms in     0.7, longest  45.04  8344 "victory-list-3" | WaitOnAddress at list::thin::start::closure$2 | ended by 18604 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    16.63 ms in     0.2, longest  99.81  8344 "victory-list-3" | WaitOnAddress at list::thin::start::closure$2 | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    16.57 ms in     0.3, longest  50.00  3412 "victory-resident-ahead" | WaitOnAddress at host::reserve::fill | ended by nobody seen
+    16.50 ms in     1.0, longest  38.46  5956 "victory-ask-reset" | WaitOnAddress at askfast::queue::closure$0::closure$0 | ended by nobody seen
+    16.42 ms in     0.7, longest  44.95  3928 "victory-list-1" | WaitOnAddress at list::thin::start::closure$2 | ended by 18604 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    15.28 ms in     1.3, longest  33.76  2208 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x22511f < victory-image-b99f876b74d4a77f+0x2a8bc5c < victory-image-b99f876b74d4a77f+0x2215eca | ended by 732 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    15.01 ms in     0.2, longest  90.08  10256 "victory-pipelines-8" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    14.66 ms in     0.7, longest  70.50  2528 "victory-log" | WaitOnAddress at  | ended by 7356 "victory-list-2"
+    13.96 ms in     0.2, longest  83.77  3412 "victory-resident-ahead" | WaitOnAddress at host::reserve::fill | ended by 8408 "victory-list-4"
+    13.72 ms in     0.2, longest  82.33  17072 "victory-pipelines-1" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    13.72 ms in     0.2, longest  82.31  8532 "victory-pipelines-4" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    13.65 ms in     0.2, longest  81.89  14404 "victory-pipelines-2" | WaitOnAddress at pipeline::make::workers::closure$0::closure$3 | ended by 8344 "victory-list-3"
+    13.63 ms in     0.2, longest  81.76  3836 "victory-aside" | WaitOnAddress at  | ended by 19096 "victory-list-0"
+    13.30 ms in     0.2, longest  79.81  11892 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x3a1a200 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 2476 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    13.12 ms in     0.2, longest  78.70  3928 "victory-list-1" | WaitOnAddress at list::thin::start::closure$2 | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    13.08 ms in     0.2, longest  78.48  8408 "victory-list-4" | WaitOnAddress at list::thin::start::closure$2 | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    13.08 ms in     0.2, longest  78.46  8344 "victory-list-3" | WaitOnAddress at list::thin::start::closure$2 | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    13.05 ms in     1.5, longest  41.61  2528 "victory-log" | WaitOnAddress at  | ended by 16288 "victory-list-7"
+    12.99 ms in     0.3, longest  55.18  2568 "dstorage 1" | WaitOnAddress at hle::modules::dstorage::work | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    12.97 ms in     0.3, longest  55.27  14552 "dstorage 0" | WaitOnAddress at hle::modules::dstorage::work | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    12.89 ms in     0.3, longest  55.19  8236 "dstorage 2" | WaitOnAddress at hle::modules::dstorage::work | ended by 2160 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    12.80 ms in     1.8, longest  17.95  12172 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    12.71 ms in     1.7, longest  17.94  16180 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    12.70 ms in     0.5, longest  66.61  2528 "victory-log" | WaitOnAddress at  | ended by 18472 "victory-submit"
+    12.70 ms in     0.2, longest  76.17  18496 "victory-list-5" | WaitOnAddress at list::thin::start::closure$2 | ended by 2028 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    12.60 ms in     1.5, longest  17.78  4872 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x221c3c2 < victory-image-b99f876b74d4a77f+0x2215eca | ended by 10688 "title-main"
+    12.51 ms in     0.3, longest  49.20  11040 (victory-image-b99f876b74d4a77f+0x2215ea1) | WaitForSingleObject at victory-image-b99f876b74d4a77f+0x22511f < victory-image-b99f876b74d4a77f+0x2a1bc0 < victory-image-b99f876b74d4a77f+0x5b6bf7e | ended by 15064 (victory-image-b99f876b74d4a77f+0x2215ea1)
+    12.45 ms in     0.5, longest  27.25  18692 "victory-pace" | WaitOnAddress at  | ended by 18472 "victory-submit"
+
+list calls of 50 us or more, per frame
+   166.15 ms in   338.3  list::execute_indirect < list::thin::Recording::translate_on < list::thin::start::closure$2
+    65.59 ms in    89.3  list::state::dispatch < list::thin::Recording::translate_on < list::thin::start::closure$2
+    20.64 ms in    51.2  list::state::dispatch_mesh < list::thin::Recording::translate_on < list::thin::start::closure$2
+    19.95 ms in    12.7  list::state::draw < list::thin::Recording::translate_on < list::thin::start::closure$2
+    11.35 ms in     9.7  list::state::draw_indexed < list::thin::Recording::translate_on < list::thin::start::closure$2
+     7.94 ms in    29.5  list::reset < list::thin::Recording::translate_on < list::thin::start::closure$2
+     1.09 ms in     1.7  list::state::targets < list::thin::Recording::translate_on < list::thin::start::closure$2
+     0.54 ms in     1.0  list::run_external < list::thin::Recording::translate_on < list::thin::start::closure$2
+     0.13 ms in     0.5  list::state::graphics_table < list::thin::Recording::translate_on < list::thin::start::closure$2
+     0.07 ms in     0.3  list::wait_needed < list::barrier_groups < list::thin::Recording::translate_on
+     0.04 ms in     0.3  list::set_pipeline < list::thin::Recording::translate_on < list::thin::start::closure$2
+     0.03 ms in     0.3  list::state::stencil_ref < list::thin::Recording::translate_on < list::thin::start::closure$2
+     0.02 ms in     0.3  list::state::viewports < list::thin::Recording::translate_on < list::thin::start::closure$2
+     0.01 ms in     0.2  list::state::depth_bounds < list::thin::Recording::translate_on < list::thin::start::closure$2
