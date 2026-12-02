@@ -841,8 +841,8 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
         .unwrap_or(o.fps);
 
     let mut s: BTreeMap<String, String> = SETTINGS.iter().map(|(k, v)| ((*k).to_owned(), (*v).to_owned())).collect();
-    let mut set = |k: &str, v: &str| drop(s.insert(k.to_owned(), v.to_owned()));
     let relay_two = s.get("VICTORY_RELAY").is_some_and(|v| v == "2");
+    let mut set = |k: &str, v: &str| drop(s.insert(k.to_owned(), v.to_owned()));
     if series_s {
         // Serialize write-watch queries across submit and heap-sync threads; epochs reuse early coverage.
         set("VICTORY_SUBMIT_PIPE", "1");
