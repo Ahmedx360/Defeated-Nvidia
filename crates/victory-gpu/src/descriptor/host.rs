@@ -1695,7 +1695,7 @@ fn host_texture_left_out() {
 
 /// Whether [`TextureQueue`] indexes queued entries by their `due` frame in a
 /// `BTreeMap<u64, Vec<Entry>>` with O(1)-maintained census counters
-/// (`VICTORY_DUE_INDEX=1`; off by default: linear scan over `entries`).
+/// (`VICTORY_DUE_INDEX=0` disables it; on by default).
 ///
 /// Even with dense 32-byte [`Entry`] records, `collect_due_and_census` scans
 /// every queued slot (25,000-33,000 entries, 800-1,060 KiB) under the queue
@@ -1712,7 +1712,7 @@ fn host_texture_left_out() {
 /// 77.8/108.9/268.7 ms (0 spikes >= 300 ms vs 2).
 pub(crate) fn due_index() -> bool {
     static ON: std::sync::OnceLock<bool> = std::sync::OnceLock::new();
-    *ON.get_or_init(|| crate::switch::on("VICTORY_DUE_INDEX"))
+    *ON.get_or_init(|| std::env::var_os("VICTORY_DUE_INDEX").is_none_or(|v| v != "0"))
 }
 
 /// Which global census bucket (`c[2]`, `c[3]`, `c[5]`) an [`Entry`] contributes
