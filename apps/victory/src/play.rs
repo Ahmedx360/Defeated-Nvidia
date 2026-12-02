@@ -841,19 +841,7 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
         .unwrap_or(o.fps);
 
     let mut s: BTreeMap<String, String> = SETTINGS.iter().map(|(k, v)| ((*k).to_owned(), (*v).to_owned())).collect();
-    let relay_two = s.get("VICTORY_RELAY").is_some_and(|v| v == "2");
     let mut set = |k: &str, v: &str| drop(s.insert(k.to_owned(), v.to_owned()));
-    if series_s {
-        // Serialize write-watch queries across submit and heap-sync threads; epochs reuse early coverage.
-        set("VICTORY_SUBMIT_PIPE", "1");
-        set("VICTORY_WATCH_PIPE_EPOCH", "1");
-        // Capture changed 64 KiB pieces in the existing compare pass, avoiding a second fetch list.
-        // The bounded ring falls back to the ordinary fetch path when full or unavailable.
-        if relay_two {
-            set("VICTORY_LAND_CAPTURE", "1");
-            set("VICTORY_LAND_CAPTURE_MB", "64");
-        }
-    }
     // Series S: a texture the title paints through another view is looked at every 12 frames
     // once found changed (VICTORY_PAINTED_EVERY, see painted_every()), not on the schedule.
     if series_s {
@@ -933,6 +921,13 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
         s.insert("VICTORY_HEAP_HOOKS".to_owned(), "1".to_owned());
         s.insert("VICTORY_SUBMIT_PIPE".to_owned(), "1".to_owned());
         s.insert("VICTORY_WATCH_PIPE_EPOCH".to_owned(), "1".to_owned());
+        // Reassert memoisation after the saved F1 overlay; --set remains the explicit opt-out.
+        s.insert("VICTORY_RANGE_MEMO".to_owned(), "1".to_owned());
+        // With relay stage 2, capture changed pieces in the compare pass instead of fetching them later.
+        if s.get("VICTORY_RELAY").is_some_and(|v| v == "2") {
+            s.insert("VICTORY_LAND_CAPTURE".to_owned(), "1".to_owned());
+            s.insert("VICTORY_LAND_CAPTURE_MB".to_owned(), "64".to_owned());
+        }
         // Larger descriptor mirror batches amortise the hot texture-queue lock.
         s.insert("VICTORY_QUEUE_BATCH_MAX".to_owned(), "256".to_owned());
         // Log the local-memory composition beside DXGI's budget/usage each second.

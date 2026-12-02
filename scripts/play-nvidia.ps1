@@ -180,13 +180,6 @@ $settings = @{
     VICTORY_WAIT_RESIDENT = 'textures'
     VICTORY_AHEAD_CARD_PCT = '95'; VICTORY_BUFFERS_KEPT = '2048'; VICTORY_AHEAD_NORMAL = '1'
 }
-if ($SeriesS) {
-    # One collector owns write-watch queries from submission and descriptor-heap sync.
-    # Epoch coverage avoids asking again for unchanged ranges; the collector log reports fallbacks.
-    $settings.VICTORY_SUBMIT_PIPE = '1'
-    $settings.VICTORY_WATCH_PIPE_EPOCH = '1'
-    $settings.VICTORY_RANGE_MEMO = '1'
-}
 # PCs with 16 GB of RAM or less: the host copies of title memory are cut on a 1 MiB grid, and an ask without a
 # length (a root view) takes its 4 MiB cell from its own 256 KiB step on, not from the cell's start. Measured on an
 # RTX 5060 Laptop (8 GB) with 16 GB of RAM, Series S, the prison's day room (diagnostics build, memory line): the
@@ -289,6 +282,11 @@ if ($SeriesS) {
     $settings.VICTORY_SUBMIT_PIPE = '1'
     $settings.VICTORY_WATCH_PIPE_EPOCH = '1'
     $settings.VICTORY_RANGE_MEMO = '1'
+    # Stage-2 relay captures changed pieces during compare, avoiding a second copy-list fetch.
+    if ($settings.VICTORY_RELAY -eq '2') {
+        $settings.VICTORY_LAND_CAPTURE = '1'
+        $settings.VICTORY_LAND_CAPTURE_MB = '64'
+    }
     # 256 operations amortise the hot texture-queue lock; the 4096-bit seen filter avoids sequential collisions.
     $settings.VICTORY_QUEUE_BATCH_MAX = '256'
     # Attribute the 8 GB adapter's over-budget usage by resource class in the next log.
