@@ -138,6 +138,9 @@ const SETTINGS: &[(&str, &str)] = &[
     ("VICTORY_TABLED_REREAD", "1"),
     ("VICTORY_QUEUE_HOST_TEXTURES", "0"),
     // Descriptor heaps' records
+    // The recorded Series S 1.0.2.1 descriptor writers can journal changed slots directly.
+    // Every site is fingerprint-checked; another executable keeps the guarded page-scan path.
+    ("VICTORY_HEAP_HOOKS", "1"),
     ("VICTORY_HEAP_SYNC_FIRST", "1"),
     ("VICTORY_SYNC_IN_PLACE", "1"),
     ("VICTORY_SPANS_QUICK", "1"),
