@@ -3033,6 +3033,9 @@ impl State {
         list.metered_command();
         #[cfg(feature = "diagnostics")]
         crate::copystat::stage("bind.heaps_root_pso", &mut mark);
+        // Share descriptor-queue updates across every shader stage in this draw.
+        // QueueFlusher still flushes on drop, before the draw is issued.
+        let mut table_flusher: Option<crate::descriptor::host::QueueFlusher<'static>> = None;
         for stage in &p.stages {
             let t = stage.translated();
             STORES.set(t.stores);
@@ -3040,7 +3043,7 @@ impl State {
             if t.stores && crate::picked::on() && crate::picked::picks(&stage.shader, &t.picks) {
                 crate::picked::runs_in(list);
             }
-            let made = self.tables(list, &t.tables, compute);
+            let made = self.tables(list, &t.tables, compute, &mut table_flusher);
             STORES.set(true);
             CARD_TABLE.set(false);
             #[cfg(feature = "diagnostics")]
@@ -6344,6 +6347,7 @@ impl State {
         list: &HostList,
         plan: &TablePlan,
         compute: bool,
+        flusher: &mut Option<crate::descriptor::host::QueueFlusher<'static>>,
     ) -> Few<(u8, u32), 16> {
         #[cfg(feature = "diagnostics")]
         let mut mark = crate::copystat::stage_mark();
@@ -6365,13 +6369,10 @@ impl State {
         }
         #[cfg(feature = "diagnostics")]
         crate::copystat::stage("tables.check", &mut mark);
-        {
-            let mut flusher: Option<crate::descriptor::host::QueueFlusher<'static>> = None;
-            for &(g, e) in &plan.direct {
-                let group = &plan.groups[g];
-                if !selected_slot(&fresh, group.slot) {
-                    self.table_entry(list, &group.entries[e], compute, &mut flusher);
-                }
+        for &(g, e) in &plan.direct {
+            let group = &plan.groups[g];
+            if !selected_slot(&fresh, group.slot) {
+                self.table_entry(list, &group.entries[e], compute, flusher);
             }
         }
         #[cfg(feature = "diagnostics")]
