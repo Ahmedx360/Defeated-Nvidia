@@ -180,6 +180,13 @@ $settings = @{
     VICTORY_WAIT_RESIDENT = 'textures'
     VICTORY_AHEAD_CARD_PCT = '95'; VICTORY_BUFFERS_KEPT = '2048'; VICTORY_AHEAD_NORMAL = '1'
 }
+if ($SeriesS) {
+    # One collector owns write-watch queries from submission and descriptor-heap sync.
+    # Epoch coverage avoids asking again for unchanged ranges; the collector log reports fallbacks.
+    $settings.VICTORY_SUBMIT_PIPE = '1'
+    $settings.VICTORY_WATCH_PIPE_EPOCH = '1'
+    $settings.VICTORY_RANGE_MEMO = '1'
+}
 # PCs with 16 GB of RAM or less: the host copies of title memory are cut on a 1 MiB grid, and an ask without a
 # length (a root view) takes its 4 MiB cell from its own 256 KiB step on, not from the cell's start. Measured on an
 # RTX 5060 Laptop (8 GB) with 16 GB of RAM, Series S, the prison's day room (diagnostics build, memory line): the

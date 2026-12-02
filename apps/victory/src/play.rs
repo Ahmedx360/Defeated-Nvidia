@@ -842,6 +842,18 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
 
     let mut s: BTreeMap<String, String> = SETTINGS.iter().map(|(k, v)| ((*k).to_owned(), (*v).to_owned())).collect();
     let mut set = |k: &str, v: &str| drop(s.insert(k.to_owned(), v.to_owned()));
+    let relay_two = s.get("VICTORY_RELAY").is_some_and(|v| v == "2");
+    if series_s {
+        // Serialize write-watch queries across submit and heap-sync threads; epochs reuse early coverage.
+        set("VICTORY_SUBMIT_PIPE", "1");
+        set("VICTORY_WATCH_PIPE_EPOCH", "1");
+        // Capture changed 64 KiB pieces in the existing compare pass, avoiding a second fetch list.
+        // The bounded ring falls back to the ordinary fetch path when full or unavailable.
+        if relay_two {
+            set("VICTORY_LAND_CAPTURE", "1");
+            set("VICTORY_LAND_CAPTURE_MB", "64");
+        }
+    }
     // Series S: a texture the title paints through another view is looked at every 12 frames
     // once found changed (VICTORY_PAINTED_EVERY, see painted_every()), not on the schedule.
     if series_s {
