@@ -116,6 +116,9 @@ const SETTINGS: &[(&str, &str)] = &[
     // The measured outdoor path asks thousands of already-current ranges again each frame.
     // Keep their coverage per copy so refreshes can skip those rereads.
     ("VICTORY_RANGE_MEMO", "1"),
+    // Index delayed texture uploads by due frame, so each pass skips future slots.
+    // RTX 3060 A/B: due-lock hold 75 -> 41 ms / 5 s; longest frame 641 -> 269 ms.
+    ("VICTORY_DUE_INDEX", "1"),
     // Textures
     ("VICTORY_TEXTURE_POOL", "1"),
     ("VICTORY_RIPE_BLOCKS", "0"),
