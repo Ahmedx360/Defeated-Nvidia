@@ -293,6 +293,8 @@ if ($SeriesS) {
     $settings.VICTORY_CARD_BREAKDOWN = '1'
     # Keep texture residency waits (needed to avoid device loss), but skip the more frequent plain-buffer waits.
     $settings.VICTORY_WAIT_RESIDENT = 'textures'
+    # Hybrid i5-13420H: pin only frame-critical threads to P-cores; leave shared workers schedulable on E-cores.
+    $settings.VICTORY_FAST_CORES = '1'
 }
 # -More: a hashtable from a PowerShell window, or NAME=VALUE strings where one cannot be written
 # (Steam's launch options, and anything else that starts this with -File, hand the arguments over

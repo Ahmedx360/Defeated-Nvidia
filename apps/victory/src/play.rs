@@ -935,6 +935,9 @@ fn settings(o: &Play, menu: &[(String, String)], streamline: Option<&Path>) -> (
         // Keep the texture page-fault safety wait, but do not synchronously wait for plain scratch/upload buffers.
         // The measured RTX 5050 run was started by victory.exe (not the PowerShell launcher), so it missed this default.
         s.insert("VICTORY_WAIT_RESIDENT".to_owned(), "textures".to_owned());
+        // This i5-13420H is 4 P + 4 E cores: keep frame-critical threads fast,
+        // but leave shared workers schedulable on E-cores instead of crowding the P-cores.
+        s.insert("VICTORY_FAST_CORES".to_owned(), "1".to_owned());
     }
     // One row for both kinds of ray tracing; `--set` below still sets either.
     if let Some(rt) = saved(RT).filter(|r| ["off", "software", "hardware"].contains(r)) {
